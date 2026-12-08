@@ -1,40 +1,368 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="ABC.7.New.York" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ABC 7 New York)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ABC%207%20New%20York&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NFL.Network.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (NFL Network HD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NFL%20Network%20HD%20DE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN FHD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20FHD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN 2 FHD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (TSN 1 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TSN.3.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (TSN 3 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%203%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="RDS.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (RDS CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20CA&code=ca&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.NFL.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (Sky Sports NFL FHD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20NFL%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.2.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (beIN SPORTS 2 FR FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.1.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN 1 ULTRA  HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%201%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="RTL.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (RTL FHD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=RTL%20FHD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sport.Top.Event.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (Sky Sport Top Event FHD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Top%20Event%20FHD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN 2 HD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.Primera.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN 2 Primera FHD ARG)
+#EXTINF:-1 tvg-id="TNT.Sports.2.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_U19_vs_Manchester_City_U19.png",[Soccer] 2026-12-08 11:00 - UEFA Youth League - Barcelona U19 vs Manchester City U19 󠁧󠁢󠁥󠁮󠁧󠁿 (TNT Sports 2 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_U19_vs_Manchester_City_U19.png",[Soccer] 2026-12-08 11:00 - UEFA Youth League - Barcelona U19 vs Manchester City U19 󠁧󠁢󠁥󠁮󠁧󠁿 (Movistar Liga de Campeones FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benevento_vs_Calcio_Padova.png",[Soccer] 2026-12-08 11:30 - Italy Serie B - Benevento vs Calcio Padova (Fox Soccer Plus HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Teledeporte.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Badalona_vs_Valencia.png",[Soccer] 2026-12-08 12:00 - Spain - Primera División Femenina - Badalona vs Valencia (Teledeporte FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Teledeporte%20FHD&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_U19_vs_Club_Brugge_U19.png",[Soccer] 2026-12-08 13:00 - UEFA Youth League - Napoli U19 vs Club Brugge U19 (Movistar Liga de Campeones 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%202%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.6.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_U19_vs_Club_Brugge_U19.png",[Soccer] 2026-12-08 13:00 - UEFA Youth League - Napoli U19 vs Club Brugge U19 (Cytavision Sports 6 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%206%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MUTV.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_U19_vs_RB_Leipzig_U19.png",[Soccer] 2026-12-08 14:00 - UEFA Youth League - Manchester United U19 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig U19 (MUTV FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MUTV%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Soccer.Plus.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Vicenza_vs_Mantova.png",[Soccer] 2026-12-08 14:00 - Italy Serie B - Vicenza vs Mantova (Fox Soccer Plus HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Soccer%20Plus%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Amarante_vs_AVS.png",[Soccer] 2026-12-08 14:00 - Portugal - Segunda liga - Amarante vs AVS (Sport TV 1 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV+.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Amarante_vs_AVS.png",[Soccer] 2026-12-08 14:00 - Portugal - Segunda liga - Amarante vs AVS (Sport TV+ PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%2B%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.1.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (DAZN 1 FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (Movistar Liga de Campeones 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%202%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Foot.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (Canal+ Foot HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (Ziggo Sport 2 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.5.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (Canal+ Sport 5 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%205%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (Digi Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (Prima Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.2.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_U19_vs_Slavia_Prague_U19.png",[Soccer] 2026-12-08 15:00 - UEFA Youth League - Bayern U19 vs Slavia Prague U19 (VIP beIN SPORTS 2 FHD KSA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%202%20FHD%20KSA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Vamos.FHD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Atletico_Madrid_vs_CD_Tenerife.png",[Soccer] 2026-12-08 15:00 - Spain - Primera División Femenina - Atletico Madrid vs CD Tenerife (Movistar Vamos FHD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Vamos%20FHD%20ES&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ON.Sport.MAX.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/El_Geish_vs_Wadi_Degla.png",[Soccer] 2026-12-08 15:00 - Egyptian Premier League - El Geish vs Wadi Degla (ON Sport MAX HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ON%20Sport%20MAX%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ON.Sport.Plus.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/National_Bank_of_Egypt_vs_El_Gounah.png",[Soccer] 2026-12-08 15:00 - Egyptian Premier League - National Bank of Egypt vs El Gounah (ON Sport Plus HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ON%20Sport%20Plus%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gloria_Bistrita_vs_ASU_Poli_Timisoara.png",[Soccer] 2026-12-08 15:30 - Romania - Liga II - Gloria Bistriţa vs ASU Poli Timişoara (Digi Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gloria_Bistrita_vs_ASU_Poli_Timisoara.png",[Soccer] 2026-12-08 15:30 - Romania - Liga II - Gloria Bistriţa vs ASU Poli Timişoara (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Gharafa_vs_Al_Nassr.png",[Soccer] 2026-12-08 16:00 - AFC Champions League Elite - Al Gharafa vs Al Nassr (ESPN 2 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Gharafa_vs_Al_Nassr.png",[Soccer] 2026-12-08 16:00 - AFC Champions League Elite - Al Gharafa vs Al Nassr (Nova Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.4.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Gharafa_vs_Al_Nassr.png",[Soccer] 2026-12-08 16:00 - AFC Champions League Elite - Al Gharafa vs Al Nassr (ESPN 4 HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%204%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Gharafa_vs_Al_Nassr.png",[Soccer] 2026-12-08 16:00 - AFC Champions League Elite - Al Gharafa vs Al Nassr (Sport 3 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Hussein_vs_Al_Seeb.png",[Soccer] 2026-12-08 16:00 - AFC Champions League Two - Al Hussein vs Al Seeb (Diema Sport 3 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Shorta_vs_East_Bengal_II.png",[Soccer] 2026-12-08 16:00 - AFC Champions League Two - Al Shorta vs East Bengal II (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.1.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Nea_Salamis_vs_Karmiotissa.png",[Soccer] 2026-12-08 17:00 - Cyprus First Division - Nea Salamis vs Karmiotissa (Cytavision Sports 1 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%201%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Teledeporte.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Espanyol.png",[Soccer] 2026-12-08 17:00 - Spain - Primera División Femenina - Barcelona vs Espanyol (Teledeporte FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Teledeporte%20FHD&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.8.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (TNT Sports 8 UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%208%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.2.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (DAZN 2 FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%202%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.3.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Movistar Liga de Campeones 3 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%203%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.3.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Sky Sport Austria 3 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%203%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.2.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Canal+ Live 2 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%202%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Canal+ Sport HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Cytavision Sports 4 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Ziggo Sport FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Max Sport 3 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.Primera.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (ESPN 2 Primera FHD ARG)
 https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20Primera%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.3.FHD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN 3 FHD BR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20BR&code=br&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.Deportes.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seattle_Seahawks_vs_Dallas_Cowboys.png",[NFL] 2026-12-08 01:15 - NFL - Seattle Seahawks vs Dallas Cowboys (ESPN Deportes US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Deportes%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Digi Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (Prima Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.5.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Viking_vs_Feyenoord.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Viking vs Feyenoord (VIP beIN SPORTS 5 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%205%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.4.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (TNT Sports 4 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%204%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Movistar Liga de Campeones 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%202%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.4.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Sky Sport Austria 4 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%204%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.1.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (DAZN 1 FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Foot.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Canal+ Foot HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.3.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Canal+ Live 3 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%203%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Cytavision Sports 3 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Ziggo Sport 2 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.4.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Max Sport 4 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Digi Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Villarreal_vs_Sabah.png",[Soccer] 2026-12-08 17:45 - UEFA Champions League - Villarreal vs Sabah (VIP beIN SPORTS 4 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.1.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/VVV_vs_RKC_Waalwijk.png",[Soccer] 2026-12-08 17:45 - Netherlands - Eerste Divisie - VVV vs RKC Waalwijk (ESPN 1 ULTRA  HD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%201%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ON.Sport.MAX.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Ceramica_Cleopatra_vs_Al_Mokawloon.png",[Soccer] 2026-12-08 18:00 - Egyptian Premier League - Ceramica Cleopatra vs Al Mokawloon (ON Sport MAX HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ON%20Sport%20MAX%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Vamos.FHD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Real_Madrid_vs_Madrid.png",[Soccer] 2026-12-08 18:00 - Spain - Primera División Femenina - Real Madrid vs Madrid (Movistar Vamos FHD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Vamos%20FHD%20ES&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Ahli_vs_Shabab_Al_Ahli.png",[Soccer] 2026-12-08 18:15 - AFC Champions League Elite - Al-Ahli vs Shabab Al Ahli (Nova Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Accrington_Stanley_vs_Tranmere_Rovers.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Accrington Stanley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tranmere Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cambridge_United_vs_Exeter_City.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Cambridge United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Exeter City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chesterfield_vs_Oldham_Athletic.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Chesterfield 󠁧󠁢󠁥󠁮󠁧󠁿 vs Oldham Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Huddersfield_Town_vs_Newcastle_United_U21.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Huddersfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Newcastle United U21 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Milton_Keynes_Dons_vs_Chelsea_U21.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Milton Keynes Dons 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea U21 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Oxford_United_vs_Brentford_U21.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Oxford United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford U21 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Stevenage_vs_Gillingham.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Stevenage 󠁧󠁢󠁥󠁮󠁧󠁿 vs Gillingham 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Stockport_County_vs_Port_Vale.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Stockport County 󠁧󠁢󠁥󠁮󠁧󠁿 vs Port Vale 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Wigan_Athletic_vs_Doncaster_Rovers.png",[Soccer] 2026-12-08 19:00 - EFL Trophy - Wigan Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 vs Doncaster Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bradford_City_vs_Nottingham_Forest_U21.png",[Soccer] 2026-12-08 19:30 - EFL Trophy - Bradford City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest U21 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Wrexham_vs_Charlton_Athletic.png",[Soccer] 2026-12-08 19:45 - EFL Championship - Wrexham 󠁧󠁢󠁷󠁬󠁳󠁿 vs Charlton Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Bromwich_Albion_vs_Cardiff_City.png",[Soccer] 2026-12-08 19:45 - EFL Championship - West Bromwich Albion 󠁧󠁢󠁥󠁮󠁧󠁿 vs Cardiff City 󠁧󠁢󠁷󠁬󠁳󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Queens_Park_Rangers_vs_Wolverhampton_Wanderers.png",[Soccer] 2026-12-08 19:45 - EFL Championship - Queens Park Rangers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wolverhampton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Millwall_vs_Sheffield_United.png",[Soccer] 2026-12-08 19:45 - EFL Championship - Millwall 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Blackburn_Rovers_vs_Norwich_City.png",[Soccer] 2026-12-08 19:45 - EFL Championship - Blackburn Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Norwich City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Swansea_City_vs_Bolton_Wanderers.png",[Soccer] 2026-12-08 19:45 - EFL Championship - Swansea City 󠁧󠁢󠁷󠁬󠁳󠁿 vs Bolton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Football.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Football FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Football%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Main.Event.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Main Event FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Main%20Event%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.6.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN Sports Max 6 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%206%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport TV 1 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Brasil.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN Brasil HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Brasil%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.9.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 9 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%209%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Ham_United_vs_Middlesbrough.png",[Soccer] 2026-12-08 20:00 - EFL Championship - West Ham United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 2 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Birmingham_City_vs_Watford.png",[Soccer] 2026-12-08 20:00 - EFL Championship - Birmingham City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Watford 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.3.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/tnt-sports-3-fhd-uk.webp",[Soccer] 2026-12-08 20:00 - All Soccer Events -  vs  (TNT Sports 3 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%203%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.6.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_vs_Club_Brugge.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Napoli vs Club Brugge (TNT Sports 6 UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%206%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Club.RTL.FHD..BE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_vs_Club_Brugge.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Napoli vs Club Brugge (Club RTL FHD  BE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Club%20RTL%20FHD%20%20BE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.7.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_vs_Club_Brugge.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Napoli vs Club Brugge (Canal+ Live 7 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%207%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.8" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_vs_Club_Brugge.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Napoli vs Club Brugge (Movistar Liga de Campeones 8)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%208&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.8.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Napoli_vs_Club_Brugge.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Napoli vs Club Brugge (VIP beIN SPORTS 8 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%208%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.7.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AEK_Athens_vs_Galatasaray.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - AEK Athens vs Galatasaray (TNT Sports 7 UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%207%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TRT.1.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AEK_Athens_vs_Galatasaray.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - AEK Athens vs Galatasaray (TRT 1 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%201%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.6.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AEK_Athens_vs_Galatasaray.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - AEK Athens vs Galatasaray (Canal+ Live 6 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%206%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.9" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AEK_Athens_vs_Galatasaray.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - AEK Athens vs Galatasaray (Movistar Liga de Campeones 9)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%209&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.3.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AEK_Athens_vs_Galatasaray.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - AEK Athens vs Galatasaray (Cytavision Sports 3 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%203%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.7.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AEK_Athens_vs_Galatasaray.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - AEK Athens vs Galatasaray (beIN SPORTS 7 HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%207%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.6.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (Ziggo Sport 6 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%206%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.5.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (TNT Sports 5 UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%205%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.5.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (Canal+ Live 5 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%205%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.7" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (Movistar Liga de Campeones 7)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%207&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.5.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (Sport TV 5 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%205%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.1.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (Cytavision Sports 1 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%201%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.3.Primera.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (ESPN 3 Primera HD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20Primera%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.6.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Roma_vs_Sporting_CP.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Roma vs Sporting CP (VIP beIN SPORTS 6 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%206%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.1.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (TNT Sports 1 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.3.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Movistar Liga de Campeones 3 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%203%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.4.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Sky Sport Austria 4 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%204%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Foot.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Canal+ Foot HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.6.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Cytavision Sports 6 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%206%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.1.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Canal+ Live 1 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%201%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV2.Sport.1.HD.NO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (TV2 Sport 1 HD NO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%201%20HD%20NO&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Digi Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Prima Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Ziggo Sport 2 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.4.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (Max Sport 4 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%204%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.2.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_PSG.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs PSG (VIP beIN SPORTS 2 FHD KSA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%202%20FHD%20KSA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Sport HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.2.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 2 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%202%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Movistar Liga de Campeones FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Plus+.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Movistar Plus+ FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Plus%2B%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.2.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Austria 2 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%202%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Ziggo Sport FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Unimas.East.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Unimas East FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Unimas%20East%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 4 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV3+.HD.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (TV3+ HD DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV3%2B%20HD%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Digi Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.1.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Prima Sport 1 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%201%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Max Sport 3 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.1.FHD.KSA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Manchester_City.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Barcelona vs Manchester City 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 1 FHD KSA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%201%20FHD%20KSA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="BNT.1.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (BNT 1 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=BNT%201%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.4.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (TNT Sports 4 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%204%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.9.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (TNT Sports 9 UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%209%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.6" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Movistar Liga de Campeones 6)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%206&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.3.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Sky Sport Austria 3 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%203%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.7.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Cytavision Sports 7 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%207%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.3.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Canal+ Live 3 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%203%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Sports.2.Argentina.HD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Fox Sports 2 Argentina HD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Sports%202%20Argentina%20HD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="CANAL+.SPORT.6.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (CANAL+ SPORT 6 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=CANAL%2B%20SPORT%206%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.3.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Ziggo Sport 3 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.4.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Digi Sport 4 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%204%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.4.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (Prima Sport 4 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%204%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.5.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bayern_Munchen_vs_Slavia_Praha.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Bayern München vs Slavia Praha (VIP beIN SPORTS 5 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%205%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.5" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Movistar Liga de Campeones 5)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%205&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.5.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Ziggo Sport 5 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%205%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.2.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (TNT Sports 2 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%202%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.1.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (DAZN 1 FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.4.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Canal+ Live 4 FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%204%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Austria.5.FHD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Sky Sport Austria 5 FHD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Austria%205%20FHD%20AT&code=at&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.Primera.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (ESPN 2 Primera FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20Primera%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.2.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Max Sport 2 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.5.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Cytavision Sports 5 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%205%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.3.HD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (Digi Sport 3 HD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%203%20HD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.4.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_RB_Leipzig.png",[Soccer] 2026-12-08 20:00 - UEFA Champions League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs RB Leipzig (VIP beIN SPORTS 4 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%204%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Talleres_de_Cordoba_Res_vs_Boca_Juniors_Res.png",[Soccer] 2026-12-08 21:00 - Argentina - Reserve League - Talleres de Córdoba Res. vs Boca Juniors Res. (TNT Sports FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.Premium.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Talleres_de_Cordoba_Res_vs_Boca_Juniors_Res.png",[Soccer] 2026-12-08 21:00 - Argentina - Reserve League - Talleres de Córdoba Res. vs Boca Juniors Res. (ESPN Premium FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20Premium%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Deportes.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Millonarios_vs_Deportivo_Cali.png",[Soccer] 2026-12-08 22:15 - Colombia Primera A - Millonarios vs Deportivo Cali (Fox Deportes HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Deportes%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.1.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Forca_Lleida.png",[Basketball] 2026-12-08 11:00 - ACB - Barcelona vs Forca Lleida (DAZN 1 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Forca_Lleida.png",[Basketball] 2026-12-08 11:00 - ACB - Barcelona vs Forca Lleida (Diema Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.1.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barcelona_vs_Forca_Lleida.png",[Basketball] 2026-12-08 11:00 - ACB - Barcelona vs Forca Lleida (Sport 1 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.Baloncesto.2.FHD.es" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Baskonia_vs_Obradoiro_CAB.png",[Basketball] 2026-12-08 11:00 - ACB - Baskonia vs Obradoiro CAB (DAZN Baloncesto 2 FHD es)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%20Baloncesto%202%20FHD%20es&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Baskonia_vs_Obradoiro_CAB.png",[Basketball] 2026-12-08 11:00 - ACB - Baskonia vs Obradoiro CAB (Diema Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Max.Sport.2.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bahcesehir_Koleji_SK_vs_BC_Balkan_Botevgrad.png",[Basketball] 2026-12-08 16:00 - EuroCup Basketball - Bahçeşehir Koleji SK vs BC Balkan Botevgrad (Max Sport 2 FHD BG)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="DAZN.Baloncesto.2.FHD.es" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Leyma_Coruna_vs_Real_Madrid.png",[Basketball] 2026-12-08 16:00 - ACB - Leyma Coruna vs Real Madrid (DAZN Baloncesto 2 FHD es)
+https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%20Baloncesto%202%20FHD%20es&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Leyma_Coruna_vs_Real_Madrid.png",[Basketball] 2026-12-08 16:00 - ACB - Leyma Coruna vs Real Madrid (Diema Sport HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.4.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Leyma_Coruna_vs_Real_Madrid.png",[Basketball] 2026-12-08 16:00 - ACB - Leyma Coruna vs Real Madrid (Sport 4 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Nova.Sports.Prime.FHD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/PAOK_BC_vs_KK_Bosna_Royal.png",[Basketball] 2026-12-08 18:00 - EuroCup Basketball - PAOK BC vs KK Bosna Royal (Nova Sports Prime FHD GR)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sports%20Prime%20FHD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="BENFICA.TV.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/BC_Prievidza_vs_Benfica_Lisboa.png",[Basketball] 2026-12-08 18:00 - FIBA Europe Cup - BC Prievidza vs Benfica Lisboa (BENFICA TV FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=BENFICA%20TV%20FHD%20PT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Diema.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Joventut_Badalona_vs_Valencia.png",[Basketball] 2026-12-08 18:00 - ACB - Joventut Badalona vs Valencia (Diema Sport 3 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.4.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Joventut_Badalona_vs_Valencia.png",[Basketball] 2026-12-08 18:00 - ACB - Joventut Badalona vs Valencia (Sport 4 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.4.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Le_Mans_vs_Tortona.png",[Basketball] 2026-12-08 19:00 - Eurocup - Le Mans vs Tortona (Polsat Sport Extra 4 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%204%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ORF.Sport+.HD.AT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/BK_Dukes_Klosterneuburg_vs_Oberwart_Gunners.png",[Basketball] 2026-12-08 19:20 - Austria Superliga - BK Dukes Klosterneuburg vs Oberwart Gunners (ORF Sport+ HD AT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ORF%20Sport%2B%20HD%20AT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sport.Start.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tenerife_vs_London_Lions.png",[Basketball] 2026-12-08 20:00 - Eurocup - Tenerife vs London Lions 󠁧󠁢󠁥󠁮󠁧󠁿 (Nova Sport Start HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sport%20Start%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.2.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tenerife_vs_London_Lions.png",[Basketball] 2026-12-08 20:00 - Eurocup - Tenerife vs London Lions 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport TV 2 FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20FHD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.4.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tenerife_vs_London_Lions.png",[Basketball] 2026-12-08 20:00 - Eurocup - Tenerife vs London Lions 󠁧󠁢󠁥󠁮󠁧󠁿 (Sport 4 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%204%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Basquete_Osasco_vs_Ceisc_Uniao_Corinthians.png",[Basketball] 2026-12-08 23:00 - Brazil NBB - Basquete Osasco vs Ceisc/União Corinthians (ESPN 2 HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Big.Ten.Network.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Seton_Hall_vs_Rutgers.png",[Basketball] 2026-12-08 23:00 - Women's College Basketball - Seton Hall vs Rutgers (Big Ten Network FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Big%20Ten%20Network%20FHD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Alabama_vs_Houston.png",[Basketball] 2026-12-08 23:30 - Men's College Basketball - Alabama vs Houston (ESPN FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20FHD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Alabama_vs_Houston.png",[Basketball] 2026-12-08 23:30 - Men's College Basketball - Alabama vs Houston (beIN Sports Max 4 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.3.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/BC_Roma_SPQR_vs_Basquet_Manresa.png",[Basketball] 2026-12-22 20:00 - EuroCup Basketball - BC Roma SPQR vs Basquet Manresa (M+ Baloncesto 3 HD ES)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%203%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.2.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/BC_Roma_SPQR_vs_Basquet_Manresa.png",[Basketball] 2026-12-22 20:00 - EuroCup Basketball - BC Roma SPQR vs Basquet Manresa (M+ Baloncesto 2 HD ES)
@@ -49,3 +377,215 @@ https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%203%20HD%20E
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%202%20HD%20ES&code=&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="M+.Baloncesto.HD.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rigas_Zelli_vs_CB_San_Pablo_Burgos.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD SE)
 https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Visby_Roma_vs_Ostersund.png",[Hockey] 2026-12-08 18:00 - HockeyAllsvenskan - Visby/Roma vs Ostersund (TV4 Hockey SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TVA.Sports.2.HD.QC" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TVA Sports 2 HD QC)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TVA%20Sports%202%20HD%20QC&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.4.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TSN 4 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%204%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TYC.Sports.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/argentina/tyc-sports-fhd-arg.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TYC Sports FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TYC%20Sports%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.5.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-5-fhd-nl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Ziggo Sport 5 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%205%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.3.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-3-fhd-pl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Polsat Sport 3 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%203%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Tennis.Channel.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Tennis Channel FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Tennis%20Channel%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TSN 1 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Tennis.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-tennis-fhd-uk.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Sky Sports Tennis FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.3.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/canada/tsn-3-fhd-ca.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TSN 3 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%203%20FHD%20CA&code=ca&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RDS.Info.QC" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (RDS Info QC)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RDS%20Info%20QC&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TVA.Sports.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TVA Sports CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TVA%20Sports%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Tennis.HD.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (TV4 Tennis HD SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Tennis%20HD%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.5.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-5-hd-cy.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Cytavision Sports 5 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%205%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.3.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-3-hd-fr.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (beIN Sports 3 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%203%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/bein-sports-max-4-hd-fr.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (beIN Sports Max 4 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Movistar.Deportes.2.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Movistar Deportes 2 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Deportes%202%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.6.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/cy/cytavision-sports-6-hd-cy.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Cytavision Sports 6 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%206%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.1.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/max-sport-1-fhd-bg.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Max Sport 1 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%201%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.2.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/max-sport-2-fhd-bg.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Max Sport 2 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.3.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/bg/max-sport-3-fhd-bg.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Max Sport 3 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Digi.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/romania/digi-sport-2-fhd-ro.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Digi Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Digi%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.4.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-4-fhd-nl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Ziggo Sport 4 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%204%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/netherlands/ziggo-sport-fhd-nl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Ziggo Sport FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sports.Prime.FHD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/nova-sports-prime-fhd-gr.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Nova Sports Prime FHD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sports%20Prime%20FHD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Nova.Sport.Start.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/greece/nova-sport-start-hd-gr.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Nova Sport Start HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Nova%20Sport%20Start%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-1-fhd-pl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/canal-sport-2-fhd-pl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Canal+ Sport 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-2-fhd-pl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Polsat Sport 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Premium.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/poland/polsat-sport-premium-2-fhd-pl.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Polsat Sport Premium 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Premium%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.Primera.FHD.ARG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/argentina/espn-2-primera-fhd-arg.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (ESPN 2 Primera FHD ARG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20Primera%20FHD%20ARG&code=ar&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.1.AU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/australia/bein-sports-1-au.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (beIN Sports 1 AU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%201%20AU&code=au&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/brazil/espn-2-hd-br.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (ESPN 2 HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.3.FHD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/brazil/espn-3-fhd-br.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (ESPN 3 FHD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%203%20FHD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.5+.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/israel/sport-5-hd-il.webp",[Tennis] 2026-12-08 13:00 - Tennis -  vs  (Sport 5+ HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%205%2B%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Golf.Channel.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-10 00:00 - PGA Tour -  vs  (Golf Channel HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Golf%20Channel%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-10 00:00 - PGA Tour -  vs  (Sky Sports Golf HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-10 00:00 - PGA Tour -  vs  (Sky Sports Golf UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Golf.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-10 00:00 - PGA Tour -  vs  (Sky Sport Golf HD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Golf%20HD%20DE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Golf+.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-10 00:00 - PGA Tour -  vs  (Golf+ HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Golf%2B%20HD%20FR&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Golf.Channel.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-11 00:00 - PGA Tour -  vs  (Golf Channel HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Golf%20Channel%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-11 00:00 - PGA Tour -  vs  (Sky Sports Golf HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-11 00:00 - PGA Tour -  vs  (Sky Sports Golf UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Golf.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-11 00:00 - PGA Tour -  vs  (Sky Sport Golf HD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Golf%20HD%20DE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Golf+.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Golf] 2026-12-11 00:00 - PGA Tour -  vs  (Golf+ HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Golf%2B%20HD%20FR&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.Fight.Pass.24/7.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC Fight Pass 24/7 FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fight%20Pass%2024%2F7%20FHD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.24/7.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC 24/7 HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%2024%2F7%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.Channel.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC Channel US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Channel%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC 1 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC 2)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.3.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC 3 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%203%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.Fightpass.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[UFC] 2026-12-12 00:00 - UFC -  vs  (UFC Fightpass HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fightpass%20HD%20BR&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-11 00:00 - WWE -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NEWROZ.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-11 00:00 - WWE -  vs  (NEWROZ WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NEWROZ%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-12 00:00 - WWE -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NEWROZ.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-12 00:00 - WWE -  vs  (NEWROZ WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NEWROZ%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-14 00:00 - WWE -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NEWROZ.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-14 00:00 - WWE -  vs  (NEWROZ WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NEWROZ%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-28 00:00 - WWE -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NEWROZ.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-28 00:00 - WWE -  vs  (NEWROZ WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NEWROZ%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.Fight.Pass.24/7.FHD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC Fight Pass 24/7 FHD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fight%20Pass%2024%2F7%20FHD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.24/7.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC 24/7 HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%2024%2F7%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.Channel.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC Channel US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Channel%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.1.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC 1 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%201%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC 2)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.3.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC 3 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%203%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.Fightpass.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2026-12-19 00:00 - Professional Fighters League -  vs  (UFC Fightpass HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%20Fightpass%20HD%20BR&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Willow.Cricket.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Dubai_Capitals_vs_Sharjah_Warriors.png",[Cricket] 2026-12-08 14:00 - International League T20 - Dubai Capitals vs Sharjah Warriors (Willow Cricket HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.1.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Dubai_Capitals_vs_Sharjah_Warriors.png",[Cricket] 2026-12-08 14:00 - International League T20 - Dubai Capitals vs Sharjah Warriors (TNT Sports 1 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ASTRO.CRICKET.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Dubai_Capitals_vs_Sharjah_Warriors.png",[Cricket] 2026-12-08 14:00 - International League T20 - Dubai Capitals vs Sharjah Warriors (ASTRO CRICKET HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ASTRO%20CRICKET%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.4.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Indies_W_vs_Pakistan_W.png",[Cricket] 2026-12-08 22:30 - 1st Women's T20 - West Indies W vs Pakistan W (TNT Sports 4 FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%204%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="PTV.SPORTS.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Indies_W_vs_Pakistan_W.png",[Cricket] 2026-12-08 22:30 - 1st Women's T20 - West Indies W vs Pakistan W (PTV SPORTS HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=PTV%20SPORTS%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TRT.Spor.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Fenerbahce_W_vs_Goztepe_W.png",[Volleyball] 2026-12-08 11:00 - Turkey Ligi Women - Fenerbahce W vs Goztepe W (TRT Spor FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TRT%20Spor%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/NEC_Red_Rockets_vs_Eczacibasi_Istanbul.png",[Volleyball] 2026-12-08 12:50 - Club World Championship Women - NEC Red Rockets vs Eczacibasi Istanbul (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.2.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/NEC_Red_Rockets_vs_Eczacibasi_Istanbul.png",[Volleyball] 2026-12-08 12:50 - Club World Championship Women - NEC Red Rockets vs Eczacibasi Istanbul (Max Sport 2 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Vakifbank_SK_vs_VC_Zhetysu.png",[Volleyball] 2026-12-08 16:20 - Club World Championship Women - Vakifbank SK vs VC Zhetysu (Polsat Sport 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.1.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/CSKA_Sofia_vs_Lokomotiv_Plovdiv.png",[Volleyball] 2026-12-08 16:30 - Challenge Cup - CSKA Sofia vs Lokomotiv Plovdiv (Max Sport 1 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%201%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Guaguas_vs_Aluron_Warta.png",[Volleyball] 2026-12-08 16:45 - Champions League - Guaguas vs Aluron Warta (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="BENFICA.TV.FHD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/TSV_Hartberg_vs_SL_Benfica.png",[Volleyball] 2026-12-08 17:00 - CEV Cup - TSV Hartberg vs SL Benfica (BENFICA TV FHD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=BENFICA%20TV%20FHD%20PT&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="RTP.2.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Castelo_Da_Maia_GC_vs_Sporting_Cp.png",[Volleyball] 2026-12-08 17:00 - Portugal Campeonato Nacional Women - Castelo Da Maia GC vs Sporting Cp (RTP 2 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=RTP%202%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.6.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Panathinaikos_vs_Galatasaray.png",[Volleyball] 2026-12-08 17:00 - Champions League - Panathinaikos vs Galatasaray (Cytavision Sports 6 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%206%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Volley_Lube_vs_Trentino_Volley.png",[Volleyball] 2026-12-08 19:15 - Champions League - Volley Lube vs Trentino Volley (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.1.FHD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Volley_Lube_vs_Trentino_Volley.png",[Volleyball] 2026-12-08 19:15 - Champions League - Volley Lube vs Trentino Volley (Max Sport 1 FHD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%201%20FHD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.3.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Volley_Lube_vs_Trentino_Volley.png",[Volleyball] 2026-12-08 19:15 - Champions League - Volley Lube vs Trentino Volley (Sport 3 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%203%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Ahly_W_vs_Sesi_Bauru_W.png",[Volleyball] 2026-12-08 19:50 - Club World Championship Women - Al Ahly W vs Sesi Bauru W (Polsat Sport 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Alliance_Lima_W_vs_Osasco_W.png",[Volleyball] 2026-12-08 23:20 - Club World Championship Women - Alliance Lima W vs Osasco W (Polsat Sport 1 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Switzerland_W_vs_Romania_W.png",[Handball] 2026-12-08 16:30 - European Championship Women - Switzerland W vs Romania W (M4 Sport FHD HU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="SRF.Zwei.HD.CH" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Switzerland_W_vs_Romania_W.png",[Handball] 2026-12-08 16:30 - European Championship Women - Switzerland W vs Romania W (SRF Zwei HD CH)
+https://cdnlivetv.tv/api/v1/channels/player/?name=SRF%20Zwei%20HD%20CH&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.3.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Switzerland_W_vs_Romania_W.png",[Handball] 2026-12-08 16:30 - European Championship Women - Switzerland W vs Romania W (Ziggo Sport 3 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%203%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Switzerland_W_vs_Romania_W.png",[Handball] 2026-12-08 16:30 - European Championship Women - Switzerland W vs Romania W (beIN Sports Max 4 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.1.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Switzerland_W_vs_Romania_W.png",[Handball] 2026-12-08 16:30 - European Championship Women - Switzerland W vs Romania W (Sport 1 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Austria_W_vs_Czech_Republic_W.png",[Handball] 2026-12-08 17:00 - European Championship Women - Austria W vs Czech Republic W (beIN SPORTS 1 FR FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Ziggo.Sport.4.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Austria_W_vs_Czech_Republic_W.png",[Handball] 2026-12-08 17:00 - European Championship Women - Austria W vs Czech Republic W (Ziggo Sport 4 FHD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%204%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV2.Sport.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slovakia_W_vs_Germany_W.png",[Handball] 2026-12-08 17:00 - European Championship Women - Slovakia W vs Germany W (TV2 Sport DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Das.Erste.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slovakia_W_vs_Germany_W.png",[Handball] 2026-12-08 17:00 - European Championship Women - Slovakia W vs Germany W (Das Erste FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Das%20Erste%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.5.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slovakia_W_vs_Germany_W.png",[Handball] 2026-12-08 17:00 - European Championship Women - Slovakia W vs Germany W (beIN Sports Max 5 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%205%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slovakia_W_vs_Germany_W.png",[Handball] 2026-12-08 17:00 - European Championship Women - Slovakia W vs Germany W (Sport 2 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV2.Sport.DK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/FYR_Macedonia_W_vs_Norway_W.png",[Handball] 2026-12-08 19:00 - European Championship Women - FYR Macedonia W vs Norway W (TV2 Sport DK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV2%20Sport%20DK&code=dk&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.4.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/FYR_Macedonia_W_vs_Norway_W.png",[Handball] 2026-12-08 19:00 - European Championship Women - FYR Macedonia W vs Norway W (beIN Sports Max 4 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%204%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.1.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/FYR_Macedonia_W_vs_Norway_W.png",[Handball] 2026-12-08 19:00 - European Championship Women - FYR Macedonia W vs Norway W (Sport 1 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Serbia_W_vs_Sweden_W.png",[Handball] 2026-12-08 19:30 - European Championship Women - Serbia W vs Sweden W (M4 Sport FHD HU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.1.FR.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Serbia_W_vs_Sweden_W.png",[Handball] 2026-12-08 19:30 - European Championship Women - Serbia W vs Sweden W (beIN SPORTS 1 FR FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%201%20FR%20FHD&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.Max.5.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Croatia_W_vs_Netherlands_W.png",[Handball] 2026-12-08 19:30 - European Championship Women - Croatia W vs Netherlands W (beIN Sports Max 5 HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%20Max%205%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Racing.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-racing-fhd-uk.webp",[Horse Racing] 2026-12-08 11:30 - Horse Racing -  vs  (Sky Sports Racing FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Racing%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Racing.TV.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/racing-tv-fhd-uk.webp",[Horse Racing] 2026-12-08 12:30 - Horse Racing -  vs  (Racing TV FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Racing%20TV%20FHD%20UK&code=gb&user=cdnlivetv&plan=free

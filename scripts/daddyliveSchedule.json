@@ -1,17 +1,5 @@
 {
-    "Thursday 17th Dec 2026 - Schedule Time UK GMT": {
-        "PPV Events": [
-            {
-                "time": "03:00",
-                "event": "\ud83d\udc4a \ud83e\udd4a Xtreme Fighting Championships 55 (XFC 55 \ud83e\udd1c)",
-                "channels": [
-                    {
-                        "channel_name": "UFC Fight Pass",
-                        "channel_id": "30"
-                    }
-                ]
-            }
-        ],
+    "Friday 18th Dec 2026 - Schedule Time UK GMT": {
         "Upcoming Events": [
             {
                 "time": "08:30",
@@ -444,6 +432,18 @@
                 ]
             }
         ],
+        "England - League One \u26bd": [
+            {
+                "time": "19:45",
+                "event": "\u26bd England - League One : Cambridge United \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f vs Stevenage \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
+                "channels": [
+                    {
+                        "channel_name": "Paramount+",
+                        "channel_id": "152"
+                    }
+                ]
+            }
+        ],
         "All Soccer Events \u26bd": [
             {
                 "time": "08:30",
@@ -600,6 +600,10 @@
                         "channel_id": "400"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    },
+                    {
                         "channel_name": "Prima Sport 1 Romania",
                         "channel_id": "583"
                     },
@@ -625,6 +629,16 @@
             },
             {
                 "time": "16:00",
+                "event": "\u26bd UAE / Qatar - Super Cup : Al Ain \ud83c\udde6\ud83c\uddea vs Al Sadd \ud83c\uddf6\ud83c\udde6",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
+                    }
+                ]
+            },
+            {
+                "time": "16:00",
                 "event": "\u26bd Jordan Cup : Al Salt \ud83c\uddef\ud83c\uddf4 vs Al Faisaly \ud83c\uddef\ud83c\uddf4",
                 "channels": [
                     {
@@ -640,6 +654,10 @@
                     {
                         "channel_name": "beIN Sports 2 Malaysia",
                         "channel_id": "713"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     },
                     {
                         "channel_name": "beIN Sports MAX 6 France",
@@ -802,6 +820,10 @@
                     {
                         "channel_name": "Thmanyah",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     }
                 ]
             },
@@ -1820,32 +1842,10 @@
                 ]
             }
         ],
-        "Field Hockey \ud83c\udfd1": [
-            {
-                "time": "12:00",
-                "event": "\ud83c\udfd1 FIH Pro League Women : Germany W \ud83c\udde9\ud83c\uddea vs Netherlands W \ud83c\uddf3\ud83c\uddf1",
-                "channels": [
-                    {
-                        "channel_name": "Magenta Sport 318",
-                        "channel_id": "7"
-                    }
-                ]
-            },
-            {
-                "time": "14:30",
-                "event": "\ud83c\udfd1 FIH Pro League : Germany \ud83c\udde9\ud83c\uddea vs Netherlands \ud83c\uddf3\ud83c\uddf1",
-                "channels": [
-                    {
-                        "channel_name": "Magenta Sport 318",
-                        "channel_id": "7"
-                    }
-                ]
-            }
-        ],
-        "Tennis Pickleball \ud83c\udfbe": [
+        "Tennis \ud83c\udfbe": [
             {
                 "time": "21:00",
-                "event": "\ud83c\udfbe PPA Tour Pickleball PPA Malibu, Calif. Round of 16 \ud83c\uddfa\ud83c\uddf8",
+                "event": "\ud83c\udfbe PPA Tour Pickleball PPA Malibu, Calif. Quarterfinals \ud83c\uddfa\ud83c\uddf8",
                 "channels": [
                     {
                         "channel_name": "Tennis Channel USA",
@@ -1854,18 +1854,14 @@
                 ]
             }
         ],
-        "Wrestling (TNA) \ud83e\udd3c": [
+        "Table Tennis \ud83c\udfd3": [
             {
-                "time": "02:00",
-                "event": "\ud83e\udd3c TNA iMPACT!",
+                "time": "17:05",
+                "event": "\ud83c\udfd3 Table Tennis Champions League - 2nd match of the 1/8 finals : KS Bogoria Grodzisk Mazowiecki \ud83c\uddf5\ud83c\uddf1 vs ASD TT Santa Tecla Nulvi \ud83c\uddee\ud83c\uddf9",
                 "channels": [
                     {
-                        "channel_name": "AMC USA",
-                        "channel_id": "303"
-                    },
-                    {
-                        "channel_name": "Sportsnet 360 Canada",
-                        "channel_id": "409"
+                        "channel_name": "Polsat Sport Extra 1 Poland",
+                        "channel_id": "993"
                     }
                 ]
             }
@@ -1878,6 +1874,202 @@
                     {
                         "channel_name": "Sportv3 Brazil",
                         "channel_id": "80"
+                    }
+                ]
+            }
+        ],
+        "Boxing \ud83e\udd4a": [
+            {
+                "time": "17:30",
+                "event": "\ud83e\udd4a SES Sports Events \u2013 Juergen Uldedaj \ud83c\udde6\ud83c\uddf1 vs Blake Caparello \ud83c\udde6\ud83c\uddfa",
+                "channels": [
+                    {
+                        "channel_name": "SuperSport 1 Albania",
+                        "channel_id": "172"
+                    }
+                ]
+            },
+            {
+                "time": "22:00",
+                "event": "\ud83e\udd4a Misfits Boxing - New Blood : Chase DeMoor vs Andrei Arlovski",
+                "channels": [
+                    {
+                        "channel_name": "DAZN PPV",
+                        "channel_id": "55"
+                    }
+                ]
+            }
+        ],
+        "MMA \ud83e\udd4a\ud83d\udc4a": [
+            {
+                "time": "13:30",
+                "event": "\ud83e\udd4b ONE Friday Fights OFF 183",
+                "channels": [
+                    {
+                        "channel_name": "beIN Sports USA",
+                        "channel_id": "425"
+                    },
+                    {
+                        "channel_name": "beIN Sports 3 Malaysia",
+                        "channel_id": "714"
+                    },
+                    {
+                        "channel_name": "beIN Sport Espanol",
+                        "channel_id": "372"
+                    },
+                    {
+                        "channel_name": "Match TV Russia",
+                        "channel_id": "127"
+                    },
+                    {
+                        "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
+                        "channel_id": "395"
+                    },
+                    {
+                        "channel_name": "Nova Sports 5 Greece",
+                        "channel_id": "635"
+                    },
+                    {
+                        "channel_name": "Oneplay Sport 1 CZ",
+                        "channel_id": "1027"
+                    },
+                    {
+                        "channel_name": "Oneplay Sport 3 CZ",
+                        "channel_id": "1029"
+                    },
+                    {
+                        "channel_name": "Oneplay Sport 4 CZ",
+                        "channel_id": "1038"
+                    },
+                    {
+                        "channel_name": "NovaSports Prime GR",
+                        "channel_id": "638"
+                    },
+                    {
+                        "channel_name": "RMC Sport 2 France",
+                        "channel_id": "120"
+                    },
+                    {
+                        "channel_name": "beIN SPORTS English 1",
+                        "channel_id": "61"
+                    },
+                    {
+                        "channel_name": "beIN SPORTS 1",
+                        "channel_id": "91"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83e\udd4b ONE Championship 50 : Antonio Cesar vs Viet Anh Do",
+                "channels": [
+                    {
+                        "channel_name": "Sky Sports Mix UK",
+                        "channel_id": "449"
+                    },
+                    {
+                        "channel_name": "Sky Sports Main Event UK",
+                        "channel_id": "38"
+                    },
+                    {
+                        "channel_name": "beIN Sports 3 Malaysia",
+                        "channel_id": "714"
+                    },
+                    {
+                        "channel_name": "RMC Sport 1 France",
+                        "channel_id": "119"
+                    },
+                    {
+                        "channel_name": "Sport TV2 Portugal",
+                        "channel_id": "74"
+                    },
+                    {
+                        "channel_name": "Nova Sports 5 Greece",
+                        "channel_id": "635"
+                    },
+                    {
+                        "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
+                        "channel_id": "395"
+                    },
+                    {
+                        "channel_name": "Canal+ Sport Poland",
+                        "channel_id": "48"
+                    },
+                    {
+                        "channel_name": "beIN SPORTS English 1",
+                        "channel_id": "61"
+                    }
+                ]
+            },
+            {
+                "time": "02:00",
+                "event": "\ud83e\udd4b Legacy Fighting Alliance (LFA) : Bittencourt vs Hartshorn",
+                "channels": [
+                    {
+                        "channel_name": "PPV Feed",
+                        "channel_id": "59"
+                    },
+                    {
+                        "channel_name": "ESPN4 Brazil",
+                        "channel_id": "85"
+                    }
+                ]
+            },
+            {
+                "time": "04:00",
+                "event": "\ud83e\udd4b Inka 64: Vicenio",
+                "channels": [
+                    {
+                        "channel_name": "UFC Fight Pass",
+                        "channel_id": "68"
+                    }
+                ]
+            }
+        ],
+        "Wrestling (SmackDown) \ud83e\udd3c": [
+            {
+                "time": "19:30",
+                "event": "\ud83e\udd3c WWE Friday Night SmackDown",
+                "channels": [
+                    {
+                        "channel_name": "USA Network",
+                        "channel_id": "343"
+                    },
+                    {
+                        "channel_name": "Sport 5 PLUS Israel",
+                        "channel_id": "145"
+                    }
+                ]
+            }
+        ],
+        "Combat sports \ud83e\udd4b": [
+            {
+                "time": "12:00",
+                "event": "\ud83e\udd4b Judo World Masters Tajikistan Day 1 \ud83c\uddf9\ud83c\uddef",
+                "channels": [
+                    {
+                        "channel_name": "RMC Sport 1 France",
+                        "channel_id": "119"
+                    },
+                    {
+                        "channel_name": "Sport TV2 Portugal",
+                        "channel_id": "74"
+                    },
+                    {
+                        "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
+                        "channel_id": "395"
+                    },
+                    {
+                        "channel_name": "Sky Sport UNO Italy",
+                        "channel_id": "461"
+                    },
+                    {
+                        "channel_name": "Sky Sport Arena Italy",
+                        "channel_id": "462"
+                    },
+                    {
+                        "channel_name": "5Stars Israel",
+                        "channel_id": "147"
                     }
                 ]
             }
@@ -2043,61 +2235,119 @@
         "Snooker Scottish Open \ud83c\udfb1": [
             {
                 "time": "13:00",
-                "event": "\ud83c\udfb1 Snooker Scottish Open : Mark Williams vs Pang Junxu",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Mark Williams \ud83c\udff4 vs Jiang Jun \ud83c\udde8\ud83c\uddf3",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk in Chat \u2014 our Mods & Staff will provide a Working Stream Link.",
-                        "channel_id": "00"
+                        "channel_name": "HBO MAX UK",
+                        "channel_id": "168"
                     }
                 ]
             },
             {
                 "time": "13:00",
-                "event": "\ud83c\udfb1 Snooker Scottish Open : Zhou Yuelong vs Kyren Wilson",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Zhou Yuelong \ud83c\udde8\ud83c\uddf3 vs Kyren Wilson \ud83c\udff4",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk in Chat \u2014 our Mods & Staff will provide a Working Stream Link.",
-                        "channel_id": "00"
+                        "channel_name": "HBO MAX UK",
+                        "channel_id": "169"
                     }
                 ]
             },
             {
                 "time": "19:00",
-                "event": "\ud83c\udfb1 Snooker Scottish Open : Lyu Haotian vs Wu Yize",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Lyu Haotian \ud83c\udde8\ud83c\uddf3 vs Wu Yize \ud83c\udde8\ud83c\uddf3",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk in Chat \u2014 our Mods & Staff will provide a Working Stream Link.",
-                        "channel_id": "00"
+                        "channel_name": "HBO MAX UK",
+                        "channel_id": "170"
                     }
                 ]
             },
             {
                 "time": "19:00",
-                "event": "\ud83c\udfb1 Snooker Scottish Open : Si Jiahui vs John Higgins",
+                "event": "\ud83c\udfb1 Scottish Open \u2013 Si Jiahui \ud83c\udde8\ud83c\uddf3 vs John Higgins \ud83c\udff4",
                 "channels": [
                     {
-                        "channel_name": "Channel Not Listed #JustAsk in Chat \u2014 our Mods & Staff will provide a Working Stream Link.",
-                        "channel_id": "00"
+                        "channel_name": "HBO MAX UK",
+                        "channel_id": "171"
                     }
                 ]
             }
         ],
-        "Alpine Ski \ud83c\udfbf": [
+        "Alpine Ski \u26f7\ufe0f\ud83c\udfbf": [
             {
-                "time": "10:45",
-                "event": "\u26f7\ufe0f Val Gardena | Men's Downhill World Cup | Day 1 \ud83c\uddee\ud83c\uddf9",
+                "time": "09:15",
+                "event": "\u26f7\ufe0f Saint Moritz | Women's Super-G World Cup | Day 1 \ud83c\udde8\ud83c\udded",
                 "channels": [
                     {
                         "channel_name": "TNT Sports 1 UK",
                         "channel_id": "31"
                     },
                     {
-                        "channel_name": "\u010cT Sport CZ",
-                        "channel_id": "1033"
+                        "channel_name": "JOJ \u0160port SK",
+                        "channel_id": "1052"
+                    },
+                    {
+                        "channel_name": "Das Erste DE",
+                        "channel_id": "739"
+                    },
+                    {
+                        "channel_name": "Ziggo Sport 5 NL",
+                        "channel_id": "383"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Poland",
+                        "channel_id": "57"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Spain",
+                        "channel_id": "524"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 France",
+                        "channel_id": "772"
+                    },
+                    {
+                        "channel_name": "Eurosport 1 SE",
+                        "channel_id": "231"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Italy",
+                        "channel_id": "878"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Greece",
+                        "channel_id": "41"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 PT",
+                        "channel_id": "903"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 CZ",
+                        "channel_id": "894"
+                    }
+                ]
+            },
+            {
+                "time": "10:45",
+                "event": "\u26f7\ufe0f Super-G | Val Gardena / Groeden \ud83c\uddee\ud83c\uddf9",
+                "channels": [
+                    {
+                        "channel_name": "TNT Sports 2 UK",
+                        "channel_id": "32"
                     },
                     {
                         "channel_name": "JOJ \u0160port SK",
                         "channel_id": "1052"
+                    },
+                    {
+                        "channel_name": "\u010cT Sport CZ",
+                        "channel_id": "1033"
+                    },
+                    {
+                        "channel_name": "Das Erste DE",
+                        "channel_id": "739"
                     },
                     {
                         "channel_name": "EuroSport 1 Poland",
@@ -2134,116 +2384,74 @@
                 ]
             }
         ],
-        "Am. Football (NFL) \ud83c\udfc8": [
+        "Am. Football (NCAAF) \ud83c\udfc8": [
             {
-                "time": "01:15",
-                "event": "\ud83c\udfc8 NFL : Los Angeles Chargers \ud83c\uddfa\ud83c\uddf8 vs San Francisco 49ers \ud83c\uddfa\ud83c\uddf8",
+                "time": "16:00",
+                "event": "\ud83c\udfc8 NCAAF : Connecticut \ud83c\uddfa\ud83c\uddf8 vs Florida Atlantic \ud83c\uddfa\ud83c\uddf8",
                 "channels": [
                     {
-                        "channel_name": "NFL Sunday Ticket",
-                        "channel_id": "1"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1208"
-                    },
-                    {
-                        "channel_name": "Sky Sports NFL UK",
-                        "channel_id": "37"
-                    },
-                    {
-                        "channel_name": "RDS CA",
-                        "channel_id": "839"
-                    },
-                    {
-                        "channel_name": "TSN1",
-                        "channel_id": "111"
+                        "channel_name": "ESPN USA",
+                        "channel_id": "44"
                     },
                     {
                         "channel_name": "TSN3",
                         "channel_id": "113"
                     },
                     {
-                        "channel_name": "Sky Sports Main Event",
-                        "channel_id": "38"
-                    },
-                    {
-                        "channel_name": "beIN Sports 2 France",
-                        "channel_id": "117"
-                    },
-                    {
-                        "channel_name": "ESPN 1 NL",
-                        "channel_id": "379"
-                    },
-                    {
-                        "channel_name": "Arena 2 Premium Serbia",
-                        "channel_id": "135"
-                    },
-                    {
-                        "channel_name": "DAZN Eleven 1 Portugal",
-                        "channel_id": "455"
-                    },
-                    {
-                        "channel_name": "RTL DE",
-                        "channel_id": "740"
-                    },
-                    {
-                        "channel_name": "Sky Sport Top Event DE",
-                        "channel_id": "556"
-                    },
-                    {
-                        "channel_name": "Fox Sports 3 Argentina",
-                        "channel_id": "789"
-                    },
-                    {
-                        "channel_name": "Arena Sport 1 Croatia",
-                        "channel_id": "432"
-                    },
-                    {
-                        "channel_name": "SporTV Brazil",
-                        "channel_id": "78"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS 8",
-                        "channel_id": "98"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS English 2",
-                        "channel_id": "90"
-                    },
-                    {
-                        "channel_name": "Sport 5 Live Israel",
-                        "channel_id": "146"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "4033"
-                    },
-                    {
-                        "channel_name": "Backup Stream",
-                        "channel_id": "5011"
-                    }
-                ]
-            }
-        ],
-        "Athletics \ud83c\udfc3": [
-            {
-                "time": "13:20",
-                "event": "\ud83c\udfc3 2026 European Cross Country Championships - Belgrade (part one) - Under 18 race \ud83c\uddf7\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "RAI Sport 1 Italy",
-                        "channel_id": "882"
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
                     }
                 ]
             },
             {
-                "time": "16:30",
-                "event": "\ud83c\udfc3 2026 European Cross Country Championships - Belgrade (Part 2) - Elite Women's/Men's Trials \ud83c\uddf7\ud83c\uddf8",
+                "time": "19:30",
+                "event": "\ud83c\udfc8 NCAAF : Cincinnati \ud83c\uddfa\ud83c\uddf8 vs Alabama \ud83c\uddfa\ud83c\uddf8",
                 "channels": [
                     {
-                        "channel_name": "RAI Sport 1 Italy",
-                        "channel_id": "882"
+                        "channel_name": "ESPN USA",
+                        "channel_id": "44"
+                    },
+                    {
+                        "channel_name": "TSN3",
+                        "channel_id": "113"
+                    },
+                    {
+                        "channel_name": "ESPN Deportes",
+                        "channel_id": "375"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83c\udfc8 NCAAF : Indiana \ud83c\uddfa\ud83c\uddf8 vs Brigham Young \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "ESPN USA",
+                        "channel_id": "44"
+                    },
+                    {
+                        "channel_name": "TSN3",
+                        "channel_id": "113"
+                    },
+                    {
+                        "channel_name": "ESPN2 USA",
+                        "channel_id": "45"
+                    },
+                    {
+                        "channel_name": "ESPNEWS",
+                        "channel_id": "288"
+                    },
+                    {
+                        "channel_name": "ESPN Deportes",
+                        "channel_id": "375"
+                    },
+                    {
+                        "channel_name": "beIN Sports 4 Max France",
+                        "channel_id": "494"
+                    },
+                    {
+                        "channel_name": "ESPN2 Brazil",
+                        "channel_id": "82"
                     }
                 ]
             }
@@ -2766,6 +2974,88 @@
                     {
                         "channel_name": "Chicago Sports Network",
                         "channel_id": "776"
+                    }
+                ]
+            }
+        ],
+        "NCAAB Basketball \ud83c\udfc0": [
+            {
+                "time": "19:00",
+                "event": "\ud83c\udfc0 NCAA : Florida Atlantic \ud83c\uddfa\ud83c\uddf8 vs Loyola Chicago \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "308"
+                    }
+                ]
+            },
+            {
+                "time": "21:30",
+                "event": "\ud83c\udfc0 NCAA : Colorado State \ud83c\uddfa\ud83c\uddf8 vs Nevada \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "308"
+                    }
+                ]
+            },
+            {
+                "time": "22:30",
+                "event": "\ud83c\udfc0 NCAA : Missouri \ud83c\uddfa\ud83c\uddf8 vs Indiana \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "FOX Sports 1 USA",
+                        "channel_id": "39"
+                    }
+                ]
+            },
+            {
+                "time": "23:00",
+                "event": "\ud83c\udfc0 NCAA : Grand Canyon \ud83c\uddfa\ud83c\uddf8 vs Florida \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "ESPNU USA",
+                        "channel_id": "316"
+                    }
+                ]
+            },
+            {
+                "time": "23:30",
+                "event": "\ud83c\udfc0 NCAA : New Haven Chargers \ud83c\uddfa\ud83c\uddf8 vs Stony Brook \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "SportsNet New York",
+                        "channel_id": "759"
+                    }
+                ]
+            },
+            {
+                "time": "00:00",
+                "event": "\ud83c\udfc0 NCAA : Drake \ud83c\uddfa\ud83c\uddf8 vs Davidson \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "308"
+                    }
+                ]
+            },
+            {
+                "time": "00:00",
+                "event": "\ud83c\udfc0 NCAA : William &amp; Mary \ud83c\uddfa\ud83c\uddf8 vs Richmond \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "MASN USA",
+                        "channel_id": "829"
+                    }
+                ]
+            },
+            {
+                "time": "02:30",
+                "event": "\ud83c\udfc0 NCAA : Iowa State \ud83c\uddfa\ud83c\uddf8 vs Missouri State \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "CBS Sports Network",
+                        "channel_id": "308"
                     }
                 ]
             }
@@ -3314,100 +3604,14 @@
                 ]
             }
         ],
-        "High School Basketball \ud83c\udfc0": [
+        "Cross Country \ud83c\udfbf\ud83c\udfc3": [
             {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 High School Basketball : Fishers \ud83c\uddfa\ud83c\uddf8 vs Pike \ud83c\uddfa\ud83c\uddf8",
+                "time": "17:15",
+                "event": "\ud83c\udfbf Nordic Combined: 2026/27 World Cup - Val di Fiemme Cross-Country Skiing - Race 3 (Mixed Teams) \ud83c\uddee\ud83c\uddf9",
                 "channels": [
                     {
-                        "channel_name": "ESPNU USA",
-                        "channel_id": "316"
-                    }
-                ]
-            }
-        ],
-        "Cycling \ud83d\udeb4": [
-            {
-                "time": "16:00",
-                "event": "\ud83d\udeb4 HG Cross Mol | Elite Race (F) \ud83c\uddf3\ud83c\uddf1",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 3 UK",
-                        "channel_id": "33"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Poland",
-                        "channel_id": "58"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Spain",
-                        "channel_id": "525"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 France",
-                        "channel_id": "773"
-                    },
-                    {
-                        "channel_name": "Eurosport 2 SE",
-                        "channel_id": "232"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Italy",
-                        "channel_id": "879"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Greece",
-                        "channel_id": "42"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 PT",
-                        "channel_id": "904"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 CZ",
-                        "channel_id": "895"
-                    }
-                ]
-            },
-            {
-                "time": "17:30",
-                "event": "\ud83d\udeb4 HG Cross Mol | Elite Race (M) \ud83c\uddf3\ud83c\uddf1",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 3 UK",
-                        "channel_id": "33"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Poland",
-                        "channel_id": "58"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Spain",
-                        "channel_id": "525"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 France",
-                        "channel_id": "773"
-                    },
-                    {
-                        "channel_name": "Eurosport 2 SE",
-                        "channel_id": "232"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Italy",
-                        "channel_id": "879"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Greece",
-                        "channel_id": "42"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 PT",
-                        "channel_id": "904"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 CZ",
-                        "channel_id": "895"
+                        "channel_name": "Rai Sport 1 IT",
+                        "channel_id": "882"
                     }
                 ]
             }
@@ -3424,6 +3628,10 @@
                     {
                         "channel_name": "Sky Sports+ UK",
                         "channel_id": "36"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
                     },
                     {
                         "channel_name": "Sky Sports Main Event",
@@ -3548,6 +3756,158 @@
                 ]
             }
         ],
+        "European Handball \ud83e\udd3e": [
+            {
+                "time": "14:00",
+                "event": "\ud83e\udd3e Women's European Championship Match for 5th place : Denmark W \ud83c\udde9\ud83c\uddf0 vs Netherlands W \ud83c\uddf3\ud83c\uddf1",
+                "channels": [
+                    {
+                        "channel_name": "\u010cT Sport CZ",
+                        "channel_id": "1033"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    },
+                    {
+                        "channel_name": "JOJ \u0160port SK",
+                        "channel_id": "1052"
+                    },
+                    {
+                        "channel_name": "TV2 Denmark",
+                        "channel_id": "817"
+                    },
+                    {
+                        "channel_name": "beIN Sports 1 France",
+                        "channel_id": "116"
+                    },
+                    {
+                        "channel_name": "Ziggo Sport 4 NL",
+                        "channel_id": "396"
+                    },
+                    {
+                        "channel_name": "M4 Sport Hungary",
+                        "channel_id": "265"
+                    },
+                    {
+                        "channel_name": "TV2 Sport Denmark",
+                        "channel_id": "810"
+                    },
+                    {
+                        "channel_name": "Sport 3 Israel",
+                        "channel_id": "142"
+                    }
+                ]
+            },
+            {
+                "time": "16:30",
+                "event": "\ud83e\udd3e Women's European Championship 1st semi-final : Hungary W \ud83c\udded\ud83c\uddfa vs Germany W \ud83c\udde9\ud83c\uddea",
+                "channels": [
+                    {
+                        "channel_name": "\u010cT Sport CZ",
+                        "channel_id": "1033"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
+                    },
+                    {
+                        "channel_name": "Arena 4 Premium Serbia",
+                        "channel_id": "160"
+                    },
+                    {
+                        "channel_name": "TV2 Denmark",
+                        "channel_id": "817"
+                    },
+                    {
+                        "channel_name": "Ziggo Sport 4 NL",
+                        "channel_id": "396"
+                    },
+                    {
+                        "channel_name": "Ziggo Sport NL",
+                        "channel_id": "393"
+                    },
+                    {
+                        "channel_name": "M4 Sport Hungary",
+                        "channel_id": "265"
+                    },
+                    {
+                        "channel_name": "TV2 Sport Denmark",
+                        "channel_id": "810"
+                    },
+                    {
+                        "channel_name": "TVP Sport Poland",
+                        "channel_id": "128"
+                    },
+                    {
+                        "channel_name": "EuroSport 2 Poland",
+                        "channel_id": "58"
+                    },
+                    {
+                        "channel_name": "Arena Sport 2 Croatia",
+                        "channel_id": "433"
+                    },
+                    {
+                        "channel_name": "Sport 3 Israel",
+                        "channel_id": "142"
+                    }
+                ]
+            },
+            {
+                "time": "19:30",
+                "event": "\ud83e\udd3e Women's European Championship 2nd semi-final : Norway W \ud83c\uddf3\ud83c\uddf4 vs France W \ud83c\uddeb\ud83c\uddf7",
+                "channels": [
+                    {
+                        "channel_name": "\u010cT Sport CZ",
+                        "channel_id": "1033"
+                    },
+                    {
+                        "channel_name": "Arena 4 Premium Serbia",
+                        "channel_id": "160"
+                    },
+                    {
+                        "channel_name": "TV2 Denmark",
+                        "channel_id": "817"
+                    },
+                    {
+                        "channel_name": "beIN Sports 3 France",
+                        "channel_id": "118"
+                    },
+                    {
+                        "channel_name": "Ziggo Sport 4 NL",
+                        "channel_id": "396"
+                    },
+                    {
+                        "channel_name": "Ziggo Sport NL",
+                        "channel_id": "393"
+                    },
+                    {
+                        "channel_name": "M4 Sport Hungary",
+                        "channel_id": "265"
+                    },
+                    {
+                        "channel_name": "TV2 Sport Denmark",
+                        "channel_id": "810"
+                    },
+                    {
+                        "channel_name": "TVP Sport Poland",
+                        "channel_id": "128"
+                    },
+                    {
+                        "channel_name": "EuroSport 2 Poland",
+                        "channel_id": "58"
+                    },
+                    {
+                        "channel_name": "Arena Sport 2 Croatia",
+                        "channel_id": "433"
+                    },
+                    {
+                        "channel_name": "Sport 3 Israel",
+                        "channel_id": "142"
+                    }
+                ]
+            }
+        ],
         "Handball \ud83e\udd3e": [
             {
                 "time": "16:00",
@@ -3604,7 +3964,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "01:21",
+                "time": "15:21",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3614,7 +3974,7 @@
                 ]
             },
             {
-                "time": "01:21",
+                "time": "15:21",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3890,156 +4250,6 @@
                 ]
             }
         ],
-        "PWHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 PWHL : Hamilton Havoc W \ud83c\udde8\ud83c\udde6 vs San Jose Sea Lions W \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "TSN5",
-                        "channel_id": "115"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 PWHL : Minnesota Golden Gophers W \ud83c\uddfa\ud83c\uddf8 vs Vancouver Goldeneyes W \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Nova Sport 6 CZ",
-                        "channel_id": "1026"
-                    }
-                ]
-            }
-        ],
-        "SHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : Farjestad BK \ud83c\uddf8\ud83c\uddea vs Orebro \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV4 Sport Live 1 Sweden",
-                        "channel_id": "703"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1212"
-                    },
-                    {
-                        "channel_name": "TV4 Sport Live 1 Sweden",
-                        "channel_id": "3061"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : IF Bjorkloven \ud83c\uddf8\ud83c\uddea vs Rogle \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV12 Sweden",
-                        "channel_id": "29"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1210"
-                    },
-                    {
-                        "channel_name": "TV12 Sweden",
-                        "channel_id": "3065"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : Lulea \ud83c\uddf8\ud83c\uddea vs Frolunda \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV4 Sportkanalen Sweden",
-                        "channel_id": "707"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1206"
-                    },
-                    {
-                        "channel_name": "TV4 Sportkanalen Sweden",
-                        "channel_id": "3066"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : Timra \ud83c\uddf8\ud83c\uddea vs Malmo \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV4 Sport Live 4 Sweden",
-                        "channel_id": "706"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1207"
-                    },
-                    {
-                        "channel_name": "TV4 Sport Live 4 Sweden",
-                        "channel_id": "3064"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : HV 71 \ud83c\uddf8\ud83c\uddea vs Brynas \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV4 Hockey Sweden",
-                        "channel_id": "700"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1211"
-                    },
-                    {
-                        "channel_name": "TV4 Hockey Sweden",
-                        "channel_id": "3067"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : Linkopings \ud83c\uddf8\ud83c\uddea vs Djurgardens \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV4 Sport Live 2 Sweden",
-                        "channel_id": "704"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1209"
-                    },
-                    {
-                        "channel_name": "TV4 Sport Live 2 Sweden",
-                        "channel_id": "3062"
-                    }
-                ]
-            },
-            {
-                "time": "18:00",
-                "event": "\ud83c\udfd2 SHL : Skelleftea \ud83c\uddf8\ud83c\uddea vs Vaxjo \ud83c\uddf8\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "TV4 Sport Live 3 Sweden",
-                        "channel_id": "705"
-                    },
-                    {
-                        "channel_name": "Event SD Stream",
-                        "channel_id": "1208"
-                    },
-                    {
-                        "channel_name": "TV4 Sport Live 3 Sweden",
-                        "channel_id": "3063"
-                    }
-                ]
-            }
-        ],
         "NHL Ice Hockey \ud83c\udfd2": [
             {
                 "time": "18:00",
@@ -4238,6 +4448,108 @@
                     {
                         "channel_name": "MAX Sport 2 Bulgaria",
                         "channel_id": "473"
+                    }
+                ]
+            }
+        ],
+        "AHL Ice Hockey \ud83c\udfd2": [
+            {
+                "time": "00:00",
+                "event": "\ud83c\udfd2 AHL : Utica Comets \ud83c\uddfa\ud83c\uddf8 vs Belleville Senators \ud83c\udde8\ud83c\udde6",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "00:00",
+                "event": "\ud83c\udfd2 AHL : Syracuse Crunch \ud83c\uddfa\ud83c\uddf8 vs Cleveland Monsters \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "00:00",
+                "event": "\ud83c\udfd2 AHL : Milwaukee Admirals \ud83c\uddfa\ud83c\uddf8 vs Grand Rapids Griffins \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "00:00",
+                "event": "\ud83c\udfd2 AHL : Rockford IceHogs \ud83c\uddfa\ud83c\uddf8 vs Manitoba Moose \ud83c\udde8\ud83c\udde6",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "00:05",
+                "event": "\ud83c\udfd2 AHL : Toronto Marlies \ud83c\udde8\ud83c\udde6 vs Rochester Americans \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "00:05",
+                "event": "\ud83c\udfd2 AHL : Hershey Bears \ud83c\uddfa\ud83c\uddf8 vs Wilkes-Barre/Scranton \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83c\udfd2 AHL : Abbotsford Canucks \ud83c\udde8\ud83c\udde6 vs Calgary Wranglers \ud83c\udde8\ud83c\udde6",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83c\udfd2 AHL : Lehigh Valley Phantoms \ud83c\uddfa\ud83c\uddf8 vs Iowa Wild \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83c\udfd2 AHL : Chicago Wolves \ud83c\uddfa\ud83c\uddf8 vs Texas Stars \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "03:10",
+                "event": "\ud83c\udfd2 AHL : San Jose Barracuda \ud83c\uddfa\ud83c\uddf8 vs Bakersfield Condors \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
                     }
                 ]
             }
@@ -4538,14 +4850,118 @@
                 ]
             }
         ],
-        "SPHL Ice Hockey \ud83c\udfd2": [
+        "USHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "16:30",
-                "event": "\ud83c\udfd2 SPHL : Quad City Storm \ud83c\uddfa\ud83c\uddf8 vs Peoria Rivermen \ud83c\uddfa\ud83c\uddf8",
+                "time": "00:00",
+                "event": "\ud83c\udfd2 USHL : Youngstown Phantoms \ud83c\uddfa\ud83c\uddf8 vs USA U18 \ud83c\uddfa\ud83c\uddf8",
                 "channels": [
                     {
                         "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
                         "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:00",
+                "event": "\ud83c\udfd2 USHL : Sioux City \ud83c\uddfa\ud83c\uddf8 vs Chicago Steel \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:05",
+                "event": "\ud83c\udfd2 USHL : Cedar Rapids \ud83c\uddfa\ud83c\uddf8 vs Dubuque Fighting Saints \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:05",
+                "event": "\ud83c\udfd2 USHL : Muskegon Lumberjacks \ud83c\uddfa\ud83c\uddf8 vs Green Bay Gamblers \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:05",
+                "event": "\ud83c\udfd2 USHL : Des Moines Buccaneers \ud83c\uddfa\ud83c\uddf8 vs Lincoln Stars \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:05",
+                "event": "\ud83c\udfd2 USHL : Madison Capitols \ud83c\uddfa\ud83c\uddf8 vs Omaha Lancers \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:05",
+                "event": "\ud83c\udfd2 USHL : Waterloo Black Hawks \ud83c\uddfa\ud83c\uddf8 vs Sioux Falls Stampede \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "01:05",
+                "event": "\ud83c\udfd2 USHL : Fargo Force \ud83c\uddfa\ud83c\uddf8 vs Tri-City Storm \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            }
+        ],
+        "Gymnastics \ud83e\udd38": [
+            {
+                "time": "00:00",
+                "event": "\ud83e\udd38 Women's College Gymnastics : Auburn Gymnastics Preview Meet \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            },
+            {
+                "time": "02:30",
+                "event": "\ud83e\udd38 Women's College Gymnastics : Purple and Gold Showcase \ud83c\uddfa\ud83c\uddf8",
+                "channels": [
+                    {
+                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
+                        "channel_id": "00"
+                    }
+                ]
+            }
+        ],
+        "Lacrosse (NLL) \ud83e\udd4d": [
+            {
+                "time": "00:30",
+                "event": "\ud83e\udd4d NLL Lacrosse : Saskatchewan Rush \ud83c\udde8\ud83c\udde6 vs Toronto Rock \ud83c\udde8\ud83c\udde6",
+                "channels": [
+                    {
+                        "channel_name": "TSN5",
+                        "channel_id": "115"
                     }
                 ]
             }
@@ -4686,6 +5102,50 @@
                 ]
             }
         ],
+        "Ski Jumping \ud83c\udfbf": [
+            {
+                "time": "16:00",
+                "event": "\ud83c\udfbf World Cup | Qualifying Engelberg | Men's HS 140 \ud83c\udde8\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "TNT Sports 4 UK",
+                        "channel_id": "34"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Poland",
+                        "channel_id": "57"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Spain",
+                        "channel_id": "524"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 France",
+                        "channel_id": "772"
+                    },
+                    {
+                        "channel_name": "Eurosport 1 SE",
+                        "channel_id": "231"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Italy",
+                        "channel_id": "878"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 Greece",
+                        "channel_id": "41"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 PT",
+                        "channel_id": "903"
+                    },
+                    {
+                        "channel_name": "EuroSport 1 CZ",
+                        "channel_id": "894"
+                    }
+                ]
+            }
+        ],
         "Volleyball \ud83c\udfd0": [
             {
                 "time": "15:00",
@@ -4736,50 +5196,6 @@
                     {
                         "channel_name": "Polsat Sport Extra 2 Poland",
                         "channel_id": "994"
-                    }
-                ]
-            }
-        ],
-        "Women's College Volleyball \ud83c\udfd0": [
-            {
-                "time": "23:30",
-                "event": "\ud83c\udfd0 Women's College Volleyball NCAA Tournament : Penn State \ud83c\uddfa\ud83c\uddf8 vs Louisville \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83c\udfd0 Women's College Volleyball NCAA Tournament : Wisconsin \ud83c\uddfa\ud83c\uddf8 vs Pittsburgh \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    }
-                ]
-            }
-        ],
-        "Water polo \ud83e\udd3d": [
-            {
-                "time": "18:00",
-                "event": "\ud83e\udd3d LEN Euro Cup : VK Jug Co \ud83c\udded\ud83c\uddf7 vs Pays D Aix Natation \ud83c\uddeb\ud83c\uddf7",
-                "channels": [
-                    {
-                        "channel_name": "Sportklub 2 Croatia",
-                        "channel_id": "102"
-                    }
-                ]
-            },
-            {
-                "time": "19:00",
-                "event": "\ud83e\udd3d Euro Cup, Group C : Apollon Smyrnis \ud83c\uddec\ud83c\uddf7 vs Barcelona \ud83c\uddea\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ERT 2 Greece",
-                        "channel_id": "185"
                     }
                 ]
             }
@@ -4952,906 +5368,6 @@
                     {
                         "channel_name": "TNT Sports 2 UK",
                         "channel_id": "32"
-                    }
-                ]
-            }
-        ],
-        "England - League One \u26bd": [
-            {
-                "time": "19:45",
-                "event": "\u26bd England - League One : Cambridge United \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f vs Stevenage \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
-                "channels": [
-                    {
-                        "channel_name": "Paramount+",
-                        "channel_id": "152"
-                    }
-                ]
-            }
-        ],
-        "Tennis \ud83c\udfbe": [
-            {
-                "time": "21:00",
-                "event": "\ud83c\udfbe PPA Tour Pickleball PPA Malibu, Calif. Quarterfinals \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Tennis Channel USA",
-                        "channel_id": "40"
-                    }
-                ]
-            }
-        ],
-        "Table Tennis \ud83c\udfd3": [
-            {
-                "time": "17:05",
-                "event": "\ud83c\udfd3 Table Tennis Champions League - 2nd match of the 1/8 finals : KS Bogoria Grodzisk Mazowiecki \ud83c\uddf5\ud83c\uddf1 vs ASD TT Santa Tecla Nulvi \ud83c\uddee\ud83c\uddf9",
-                "channels": [
-                    {
-                        "channel_name": "Polsat Sport Extra 1 Poland",
-                        "channel_id": "993"
-                    }
-                ]
-            }
-        ],
-        "Boxing \ud83e\udd4a": [
-            {
-                "time": "01:00",
-                "event": "\ud83e\udd4a Boxing : DeMoor vs Arlovski",
-                "channels": [
-                    {
-                        "channel_name": "DAZN PPV",
-                        "channel_id": "55"
-                    }
-                ]
-            }
-        ],
-        "MMA \ud83e\udd4a\ud83d\udc4a": [
-            {
-                "time": "13:30",
-                "event": "\ud83e\udd4b ONE Friday Fights OFF 183",
-                "channels": [
-                    {
-                        "channel_name": "beIN Sports USA",
-                        "channel_id": "425"
-                    },
-                    {
-                        "channel_name": "beIN Sports 3 Malaysia",
-                        "channel_id": "714"
-                    },
-                    {
-                        "channel_name": "beIN Sport Espanol",
-                        "channel_id": "372"
-                    },
-                    {
-                        "channel_name": "Match TV Russia",
-                        "channel_id": "127"
-                    },
-                    {
-                        "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
-                        "channel_id": "395"
-                    },
-                    {
-                        "channel_name": "Nova Sports 5 Greece",
-                        "channel_id": "635"
-                    },
-                    {
-                        "channel_name": "Oneplay Sport 1 CZ",
-                        "channel_id": "1027"
-                    },
-                    {
-                        "channel_name": "Oneplay Sport 3 CZ",
-                        "channel_id": "1029"
-                    },
-                    {
-                        "channel_name": "Oneplay Sport 4 CZ",
-                        "channel_id": "1038"
-                    },
-                    {
-                        "channel_name": "NovaSports Prime GR",
-                        "channel_id": "638"
-                    },
-                    {
-                        "channel_name": "RMC Sport 2 France",
-                        "channel_id": "120"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS English 1",
-                        "channel_id": "61"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS 1",
-                        "channel_id": "91"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83e\udd4b ONE Championship 50 : Antonio Cesar vs Viet Anh Do",
-                "channels": [
-                    {
-                        "channel_name": "Sky Sports Mix UK",
-                        "channel_id": "449"
-                    },
-                    {
-                        "channel_name": "Sky Sports Main Event UK",
-                        "channel_id": "38"
-                    },
-                    {
-                        "channel_name": "beIN Sports 3 Malaysia",
-                        "channel_id": "714"
-                    },
-                    {
-                        "channel_name": "RMC Sport 1 France",
-                        "channel_id": "119"
-                    },
-                    {
-                        "channel_name": "Sport TV2 Portugal",
-                        "channel_id": "74"
-                    },
-                    {
-                        "channel_name": "Nova Sports 5 Greece",
-                        "channel_id": "635"
-                    },
-                    {
-                        "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
-                        "channel_id": "395"
-                    },
-                    {
-                        "channel_name": "Canal+ Sport Poland",
-                        "channel_id": "48"
-                    },
-                    {
-                        "channel_name": "beIN SPORTS English 1",
-                        "channel_id": "61"
-                    }
-                ]
-            },
-            {
-                "time": "02:00",
-                "event": "\ud83e\udd4b Legacy Fighting Alliance (LFA) : Bittencourt vs Hartshorn",
-                "channels": [
-                    {
-                        "channel_name": "PPV Feed",
-                        "channel_id": "59"
-                    },
-                    {
-                        "channel_name": "ESPN4 Brazil",
-                        "channel_id": "85"
-                    }
-                ]
-            },
-            {
-                "time": "04:00",
-                "event": "\ud83e\udd4b 64 KINKA MMA",
-                "channels": [
-                    {
-                        "channel_name": "UFC Fight Pass",
-                        "channel_id": "68"
-                    }
-                ]
-            }
-        ],
-        "Wrestling (SmackDown) \ud83e\udd3c": [
-            {
-                "time": "19:30",
-                "event": "\ud83e\udd3c WWE Friday Night SmackDown",
-                "channels": [
-                    {
-                        "channel_name": "USA Network",
-                        "channel_id": "343"
-                    },
-                    {
-                        "channel_name": "Sport 5 PLUS Israel",
-                        "channel_id": "145"
-                    }
-                ]
-            }
-        ],
-        "Combat sports \ud83e\udd4b": [
-            {
-                "time": "12:00",
-                "event": "\ud83e\udd4b Judo World Masters Tajikistan Day 1 \ud83c\uddf9\ud83c\uddef",
-                "channels": [
-                    {
-                        "channel_name": "RMC Sport 1 France",
-                        "channel_id": "119"
-                    },
-                    {
-                        "channel_name": "Sport TV2 Portugal",
-                        "channel_id": "74"
-                    },
-                    {
-                        "channel_name": "\u041c\u0410\u0422\u0427! \u0411\u041e\u0415\u0426 Russia",
-                        "channel_id": "395"
-                    },
-                    {
-                        "channel_name": "Sky Sport UNO Italy",
-                        "channel_id": "461"
-                    },
-                    {
-                        "channel_name": "Sky Sport Arena Italy",
-                        "channel_id": "462"
-                    },
-                    {
-                        "channel_name": "5Stars Israel",
-                        "channel_id": "147"
-                    }
-                ]
-            }
-        ],
-        "Alpine Ski \u26f7\ufe0f\ud83c\udfbf": [
-            {
-                "time": "09:15",
-                "event": "\u26f7\ufe0f Saint Moritz | Women's Super-G World Cup | Day 1 \ud83c\udde8\ud83c\udded",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 1 UK",
-                        "channel_id": "31"
-                    },
-                    {
-                        "channel_name": "JOJ \u0160port SK",
-                        "channel_id": "1052"
-                    },
-                    {
-                        "channel_name": "Das Erste DE",
-                        "channel_id": "739"
-                    },
-                    {
-                        "channel_name": "Ziggo Sport 5 NL",
-                        "channel_id": "383"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Poland",
-                        "channel_id": "57"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Spain",
-                        "channel_id": "524"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 France",
-                        "channel_id": "772"
-                    },
-                    {
-                        "channel_name": "Eurosport 1 SE",
-                        "channel_id": "231"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Italy",
-                        "channel_id": "878"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Greece",
-                        "channel_id": "41"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 PT",
-                        "channel_id": "903"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 CZ",
-                        "channel_id": "894"
-                    }
-                ]
-            },
-            {
-                "time": "10:45",
-                "event": "\u26f7\ufe0f Super-G | Val Gardena / Groeden \ud83c\uddee\ud83c\uddf9",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 2 UK",
-                        "channel_id": "32"
-                    },
-                    {
-                        "channel_name": "JOJ \u0160port SK",
-                        "channel_id": "1052"
-                    },
-                    {
-                        "channel_name": "\u010cT Sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "Das Erste DE",
-                        "channel_id": "739"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Poland",
-                        "channel_id": "57"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Spain",
-                        "channel_id": "524"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 France",
-                        "channel_id": "772"
-                    },
-                    {
-                        "channel_name": "Eurosport 1 SE",
-                        "channel_id": "231"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Italy",
-                        "channel_id": "878"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Greece",
-                        "channel_id": "41"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 PT",
-                        "channel_id": "903"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 CZ",
-                        "channel_id": "894"
-                    }
-                ]
-            }
-        ],
-        "Am. Football (NCAAF) \ud83c\udfc8": [
-            {
-                "time": "16:00",
-                "event": "\ud83c\udfc8 NCAAF : Connecticut \ud83c\uddfa\ud83c\uddf8 vs Florida Atlantic \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    },
-                    {
-                        "channel_name": "TSN3",
-                        "channel_id": "113"
-                    }
-                ]
-            },
-            {
-                "time": "19:30",
-                "event": "\ud83c\udfc8 NCAAF : Cincinnati \ud83c\uddfa\ud83c\uddf8 vs Alabama \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    },
-                    {
-                        "channel_name": "TSN3",
-                        "channel_id": "113"
-                    },
-                    {
-                        "channel_name": "ESPN Deportes",
-                        "channel_id": "375"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfc8 NCAAF : Indiana \ud83c\uddfa\ud83c\uddf8 vs Brigham Young \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPN USA",
-                        "channel_id": "44"
-                    },
-                    {
-                        "channel_name": "TSN3",
-                        "channel_id": "113"
-                    },
-                    {
-                        "channel_name": "ESPN2 USA",
-                        "channel_id": "45"
-                    },
-                    {
-                        "channel_name": "ESPNEWS",
-                        "channel_id": "288"
-                    },
-                    {
-                        "channel_name": "ESPN Deportes",
-                        "channel_id": "375"
-                    },
-                    {
-                        "channel_name": "beIN Sports 4 Max France",
-                        "channel_id": "494"
-                    },
-                    {
-                        "channel_name": "ESPN2 Brazil",
-                        "channel_id": "82"
-                    }
-                ]
-            }
-        ],
-        "NCAAB Basketball \ud83c\udfc0": [
-            {
-                "time": "19:00",
-                "event": "\ud83c\udfc0 NCAA : Florida Atlantic \ud83c\uddfa\ud83c\uddf8 vs Loyola Chicago \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Network",
-                        "channel_id": "308"
-                    }
-                ]
-            },
-            {
-                "time": "21:30",
-                "event": "\ud83c\udfc0 NCAA : Colorado State \ud83c\uddfa\ud83c\uddf8 vs Nevada \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Network",
-                        "channel_id": "308"
-                    }
-                ]
-            },
-            {
-                "time": "22:30",
-                "event": "\ud83c\udfc0 NCAA : Missouri \ud83c\uddfa\ud83c\uddf8 vs Indiana \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "FOX Sports 1 USA",
-                        "channel_id": "39"
-                    }
-                ]
-            },
-            {
-                "time": "23:00",
-                "event": "\ud83c\udfc0 NCAA : Grand Canyon \ud83c\uddfa\ud83c\uddf8 vs Florida \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "ESPNU USA",
-                        "channel_id": "316"
-                    }
-                ]
-            },
-            {
-                "time": "23:30",
-                "event": "\ud83c\udfc0 NCAA : New Haven Chargers \ud83c\uddfa\ud83c\uddf8 vs Stony Brook \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "SportsNet New York",
-                        "channel_id": "759"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 NCAA : Drake \ud83c\uddfa\ud83c\uddf8 vs Davidson \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Network",
-                        "channel_id": "308"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfc0 NCAA : William &amp; Mary \ud83c\uddfa\ud83c\uddf8 vs Richmond \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "MASN USA",
-                        "channel_id": "829"
-                    }
-                ]
-            },
-            {
-                "time": "02:30",
-                "event": "\ud83c\udfc0 NCAA : Iowa State \ud83c\uddfa\ud83c\uddf8 vs Missouri State \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "CBS Sports Network",
-                        "channel_id": "308"
-                    }
-                ]
-            }
-        ],
-        "Cross Country \ud83c\udfbf\ud83c\udfc3": [
-            {
-                "time": "17:15",
-                "event": "\ud83c\udfbf Nordic Combined: 2026/27 World Cup - Val di Fiemme Cross-Country Skiing - Race 3 (Mixed Teams) \ud83c\uddee\ud83c\uddf9",
-                "channels": [
-                    {
-                        "channel_name": "Rai Sport 1 IT",
-                        "channel_id": "882"
-                    }
-                ]
-            }
-        ],
-        "European Handball \ud83e\udd3e": [
-            {
-                "time": "14:00",
-                "event": "\ud83e\udd3e Women's European Championship Match for 5th place : Denmark W \ud83c\udde9\ud83c\uddf0 vs Netherlands W \ud83c\uddf3\ud83c\uddf1",
-                "channels": [
-                    {
-                        "channel_name": "\u010cT Sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "JOJ \u0160port SK",
-                        "channel_id": "1052"
-                    },
-                    {
-                        "channel_name": "TV2 Denmark",
-                        "channel_id": "817"
-                    },
-                    {
-                        "channel_name": "beIN Sports 1 France",
-                        "channel_id": "116"
-                    },
-                    {
-                        "channel_name": "Ziggo Sport 4 NL",
-                        "channel_id": "396"
-                    },
-                    {
-                        "channel_name": "M4 Sport Hungary",
-                        "channel_id": "265"
-                    },
-                    {
-                        "channel_name": "TV2 Sport Denmark",
-                        "channel_id": "810"
-                    },
-                    {
-                        "channel_name": "Sport 3 Israel",
-                        "channel_id": "142"
-                    }
-                ]
-            },
-            {
-                "time": "16:30",
-                "event": "\ud83e\udd3e Women's European Championship 1st semi-final : Hungary W \ud83c\udded\ud83c\uddfa vs Germany W \ud83c\udde9\ud83c\uddea",
-                "channels": [
-                    {
-                        "channel_name": "\u010cT Sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "Arena 4 Premium Serbia",
-                        "channel_id": "160"
-                    },
-                    {
-                        "channel_name": "TV2 Denmark",
-                        "channel_id": "817"
-                    },
-                    {
-                        "channel_name": "Ziggo Sport 4 NL",
-                        "channel_id": "396"
-                    },
-                    {
-                        "channel_name": "Ziggo Sport NL",
-                        "channel_id": "393"
-                    },
-                    {
-                        "channel_name": "M4 Sport Hungary",
-                        "channel_id": "265"
-                    },
-                    {
-                        "channel_name": "TV2 Sport Denmark",
-                        "channel_id": "810"
-                    },
-                    {
-                        "channel_name": "TVP Sport Poland",
-                        "channel_id": "128"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Poland",
-                        "channel_id": "58"
-                    },
-                    {
-                        "channel_name": "Arena Sport 2 Croatia",
-                        "channel_id": "433"
-                    },
-                    {
-                        "channel_name": "Sport 3 Israel",
-                        "channel_id": "142"
-                    }
-                ]
-            },
-            {
-                "time": "19:30",
-                "event": "\ud83e\udd3e Women's European Championship 2nd semi-final : Norway W \ud83c\uddf3\ud83c\uddf4 vs France W \ud83c\uddeb\ud83c\uddf7",
-                "channels": [
-                    {
-                        "channel_name": "\u010cT Sport CZ",
-                        "channel_id": "1033"
-                    },
-                    {
-                        "channel_name": "Arena 4 Premium Serbia",
-                        "channel_id": "160"
-                    },
-                    {
-                        "channel_name": "TV2 Denmark",
-                        "channel_id": "817"
-                    },
-                    {
-                        "channel_name": "beIN Sports 3 France",
-                        "channel_id": "118"
-                    },
-                    {
-                        "channel_name": "Ziggo Sport 4 NL",
-                        "channel_id": "396"
-                    },
-                    {
-                        "channel_name": "Ziggo Sport NL",
-                        "channel_id": "393"
-                    },
-                    {
-                        "channel_name": "M4 Sport Hungary",
-                        "channel_id": "265"
-                    },
-                    {
-                        "channel_name": "TV2 Sport Denmark",
-                        "channel_id": "810"
-                    },
-                    {
-                        "channel_name": "TVP Sport Poland",
-                        "channel_id": "128"
-                    },
-                    {
-                        "channel_name": "EuroSport 2 Poland",
-                        "channel_id": "58"
-                    },
-                    {
-                        "channel_name": "Arena Sport 2 Croatia",
-                        "channel_id": "433"
-                    },
-                    {
-                        "channel_name": "Sport 3 Israel",
-                        "channel_id": "142"
-                    }
-                ]
-            }
-        ],
-        "AHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 AHL : Utica Comets \ud83c\uddfa\ud83c\uddf8 vs Belleville Senators \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 AHL : Syracuse Crunch \ud83c\uddfa\ud83c\uddf8 vs Cleveland Monsters \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 AHL : Milwaukee Admirals \ud83c\uddfa\ud83c\uddf8 vs Grand Rapids Griffins \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 AHL : Rockford IceHogs \ud83c\uddfa\ud83c\uddf8 vs Manitoba Moose \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:05",
-                "event": "\ud83c\udfd2 AHL : Toronto Marlies \ud83c\udde8\ud83c\udde6 vs Rochester Americans \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "00:05",
-                "event": "\ud83c\udfd2 AHL : Hershey Bears \ud83c\uddfa\ud83c\uddf8 vs Wilkes-Barre/Scranton \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 AHL : Abbotsford Canucks \ud83c\udde8\ud83c\udde6 vs Calgary Wranglers \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 AHL : Lehigh Valley Phantoms \ud83c\uddfa\ud83c\uddf8 vs Iowa Wild \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 AHL : Chicago Wolves \ud83c\uddfa\ud83c\uddf8 vs Texas Stars \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "03:10",
-                "event": "\ud83c\udfd2 AHL : San Jose Barracuda \ud83c\uddfa\ud83c\uddf8 vs Bakersfield Condors \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "USHL Ice Hockey \ud83c\udfd2": [
-            {
-                "time": "00:00",
-                "event": "\ud83c\udfd2 USHL : Youngstown Phantoms \ud83c\uddfa\ud83c\uddf8 vs USA U18 \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:00",
-                "event": "\ud83c\udfd2 USHL : Sioux City \ud83c\uddfa\ud83c\uddf8 vs Chicago Steel \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 USHL : Cedar Rapids \ud83c\uddfa\ud83c\uddf8 vs Dubuque Fighting Saints \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 USHL : Muskegon Lumberjacks \ud83c\uddfa\ud83c\uddf8 vs Green Bay Gamblers \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 USHL : Des Moines Buccaneers \ud83c\uddfa\ud83c\uddf8 vs Lincoln Stars \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 USHL : Madison Capitols \ud83c\uddfa\ud83c\uddf8 vs Omaha Lancers \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 USHL : Waterloo Black Hawks \ud83c\uddfa\ud83c\uddf8 vs Sioux Falls Stampede \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "01:05",
-                "event": "\ud83c\udfd2 USHL : Fargo Force \ud83c\uddfa\ud83c\uddf8 vs Tri-City Storm \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "Gymnastics \ud83e\udd38": [
-            {
-                "time": "00:00",
-                "event": "\ud83e\udd38 Women's College Gymnastics : Auburn Gymnastics Preview Meet \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            },
-            {
-                "time": "02:30",
-                "event": "\ud83e\udd38 Women's College Gymnastics : Purple and Gold Showcase \ud83c\uddfa\ud83c\uddf8",
-                "channels": [
-                    {
-                        "channel_name": "Channel Not Listed \ud83d\udcac#JustAsk in Chat \u2014 our Mods &amp; Staff will provide a Working Stream Link. \ud83d\udd17",
-                        "channel_id": "00"
-                    }
-                ]
-            }
-        ],
-        "Lacrosse (NLL) \ud83e\udd4d": [
-            {
-                "time": "00:30",
-                "event": "\ud83e\udd4d NLL Lacrosse : Saskatchewan Rush \ud83c\udde8\ud83c\udde6 vs Toronto Rock \ud83c\udde8\ud83c\udde6",
-                "channels": [
-                    {
-                        "channel_name": "TSN5",
-                        "channel_id": "115"
-                    }
-                ]
-            }
-        ],
-        "Ski Jumping \ud83c\udfbf": [
-            {
-                "time": "16:00",
-                "event": "\ud83c\udfbf World Cup | Qualifying Engelberg | Men's HS 140 \ud83c\udde8\ud83c\udded",
-                "channels": [
-                    {
-                        "channel_name": "TNT Sports 4 UK",
-                        "channel_id": "34"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Poland",
-                        "channel_id": "57"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Spain",
-                        "channel_id": "524"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 France",
-                        "channel_id": "772"
-                    },
-                    {
-                        "channel_name": "Eurosport 1 SE",
-                        "channel_id": "231"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Italy",
-                        "channel_id": "878"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 Greece",
-                        "channel_id": "41"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 PT",
-                        "channel_id": "903"
-                    },
-                    {
-                        "channel_name": "EuroSport 1 CZ",
-                        "channel_id": "894"
                     }
                 ]
             }

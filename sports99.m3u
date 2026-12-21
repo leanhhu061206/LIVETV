@@ -1,13 +1,7 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rio_Ave_vs_Benfica.png",[Soccer] 2026-12-21 18:45 - Portugal - Primeira Liga - Rio Ave vs Benfica (Ziggo Sport 2 FHD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sport.Premier.League.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chelsea_vs_Aston_Villa.png",[Soccer] 2026-12-21 20:00 - England - Premier League - Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 vs Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Premier League HD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Premier%20League%20HD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Ziggo.Sport.2.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Famalicao_vs_Porto.png",[Soccer] 2026-12-21 20:45 - Portugal - Primeira Liga - Famalicão vs Porto (Ziggo Sport 2 FHD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%202%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sport.Mix.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Washington_Capitals_vs_Toronto_Maple_Leafs.png",[Hockey] 2026-12-21 19:00 - NHL - Washington Capitals vs Toronto Maple Leafs (Sky Sport Mix HD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20HD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Washington_Capitals_vs_Toronto_Maple_Leafs.png",[Hockey] 2026-12-21 19:00 - NHL - Washington Capitals vs Toronto Maple Leafs (ESPN 2 ULTRA  HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Action.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2026-12-21 19:00 - Darts -  vs  (Sky Sports Action HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Action%20HD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/HC_Fribourg_Gotteron_vs_SCL_Tigers_Langnau.png",[Hockey] 2026-12-21 18:45 - Switzerland  National League - HC Fribourg-Gotteron vs SCL Tigers Langnau (TV4 Hockey SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bielsko_Biala_W_vs_Bydgoszcz_W.png",[Volleyball] 2026-12-21 16:30 - Orlen Liga Women - Bielsko-Biala W vs Bydgoszcz W (Polsat Sport Extra 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Polsat.Sport.Extra.2.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rzeszow_W_vs_LKS_Lodz_W.png",[Volleyball] 2026-12-21 19:30 - Orlen Liga Women - Rzeszow W vs LKS Lodz W (Polsat Sport Extra 2 FHD PL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%20Extra%202%20FHD%20PL&code=pl&user=cdnlivetv&plan=free

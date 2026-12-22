@@ -1,5 +1,19 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Viaplay.Sports.1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Viaplay Sports 1 HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Cytavision Sports 4 HD CY)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Notts_County_vs_Blackpool.png",[Soccer] 2026-12-22 19:00 - England - EFL Trophy - Notts County 󠁧󠁢󠁥󠁮󠁧󠁿 vs Blackpool 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Wycombe_Wanderers_vs_Arsenal_U21.png",[Soccer] 2026-12-22 19:00 - England - EFL Trophy - Wycombe Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal U21 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barnet_vs_Leicester_City.png",[Soccer] 2026-12-22 19:00 - England - EFL Trophy - Barnet 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leicester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Luton_Town_vs_Crystal_Palace_U21.png",[Soccer] 2026-12-22 19:00 - England - EFL Trophy - Luton Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crystal Palace U21 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Mansfield_Town_vs_Leyton_Orient.png",[Soccer] 2026-12-22 19:45 - England - League One - Mansfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leyton Orient 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Bein.Sports.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sporting_CP_vs_Estoril.png",[Soccer] 2026-12-22 20:45 - Portugal - Primeira Liga - Sporting CP vs Estoril (Bein Sports US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Bein%20Sports%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.BACKUP.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Delaware_Fightin_vs_Miami_RedHawks.png",[NFL] 2026-12-22 18:30 - NCAAF - Delaware Fightin vs Miami RedHawks (ESPN BACKUP US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20BACKUP%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.Sports.2.HD.FR.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Barcelona.png",[Basketball] 2026-12-22 19:00 - Euroleague - ASVEL Lyon-Villeurbanne vs Barcelona (beIN Sports 2 HD FR FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20Sports%202%20HD%20FR%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TNT.Sports.1.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_Zealand_W_vs_Bangladesh_W.png",[Cricket] 2026-12-22 22:00 - One Day International Women - New Zealand W vs Bangladesh W (TNT Sports 1 UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20UK&code=gb&user=cdnlivetv&plan=free

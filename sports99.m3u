@@ -1,13 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Ziggo.Sport.FHD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Ziggo Sport FHD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Ziggo%20Sport%20FHD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="DAZN.1.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (DAZN 1 HD DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=DAZN%201%20HD%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TELEMUNDO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (TELEMUNDO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TELEMUNDO&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.1.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Sport 1 HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%201%20HD%20IL&code=il&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Besiktas_vs_Fenerbahce.png",[Basketball] 2026-12-22 17:00 - Euroleague - Besiktas vs Fenerbahce (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sports.1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Viaplay Sports 1 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%201%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Inter_Milan_vs_Lazio.png",[Soccer] 2026-12-22 20:00 - Supercoppa Italiana - Inter Milan vs Lazio (Cytavision Sports 4 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free

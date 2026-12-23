@@ -2,7 +2,7 @@
     "Wednesday 23rd Dec 2026 - Schedule Time UK GMT": {
         "Merry Christmas\ud83c\udf84\ud83c\udf85": [
             {
-                "time": "08:45",
+                "time": "15:29",
                 "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
                 "channels": [
                     {
@@ -550,6 +550,20 @@
                     {
                         "channel_name": "Sportklub 1 Croatia",
                         "channel_id": "101"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
+                "event": "\u26bd Malaysia \ud83c\uddf2\ud83c\uddfe - Malaysia Super League \u2013 Terengganu FC \ud83c\uddf2\ud83c\uddfe vs Kuching City FC \ud83c\uddf2\ud83c\uddfe",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
                     }
                 ]
             },
@@ -570,6 +584,10 @@
                     {
                         "channel_name": "Skai TV Greece",
                         "channel_id": "59"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
                     }
                 ]
             },
@@ -584,6 +602,10 @@
                     {
                         "channel_name": "Sportklub 5 Croatia",
                         "channel_id": "68"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
                     }
                 ]
             },
@@ -618,12 +640,26 @@
                 ]
             },
             {
+                "time": "15:35",
+                "event": "\u26bd UAE \ud83c\udde6\ud83c\uddea - UAE Pro League \u2013 Ajman Club \ud83c\udde6\ud83c\uddea vs Al Wasl FC \ud83c\udde6\ud83c\uddea",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
+                    }
+                ]
+            },
+            {
                 "time": "16:00",
                 "event": "\u26bd Morocco - Botola Pro : RSB Berkane \ud83c\uddf2\ud83c\udde6 vs Widad T\u00e9mara \ud83c\uddf2\ud83c\udde6",
                 "channels": [
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "3"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
                     }
                 ]
             },
@@ -634,6 +670,10 @@
                     {
                         "channel_name": "Thmanyah 1",
                         "channel_id": "4"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
                     },
                     {
                         "channel_name": "KTV Sport",
@@ -690,6 +730,10 @@
                     {
                         "channel_name": "A Spor Turkey",
                         "channel_id": "1011"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
                     }
                 ]
             },
@@ -704,6 +748,10 @@
                     {
                         "channel_name": "Arena Sport 2 Serbia",
                         "channel_id": "430"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     }
                 ]
             },
@@ -1438,6 +1486,10 @@
                         "channel_id": "10"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 3 Spain",
                         "channel_id": "15"
                     },
@@ -1612,6 +1664,10 @@
                     {
                         "channel_name": "MagentaSport 4 Greece",
                         "channel_id": "625"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
                     },
                     {
                         "channel_name": "TRT SPOR Turkey",
@@ -2498,7 +2554,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "08:45",
+                "time": "15:29",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -2508,7 +2564,7 @@
                 ]
             },
             {
-                "time": "08:45",
+                "time": "15:29",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {

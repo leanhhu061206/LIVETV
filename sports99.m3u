@@ -1,43 +1,17 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="A.SPOR.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Band_rmaspor_vs_Genclerbirligi.png",[Soccer] 2026-12-23 10:00 - Turkey - Turkish Cup - Bandırmaspor vs Gençlerbirliği (A SPOR FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="A.SPOR.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sivasspor_vs_Samsunspor.png",[Soccer] 2026-12-23 12:00 - Turkey - Turkish Cup - Sivasspor vs Samsunspor (A SPOR FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="A.SPOR.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/BB_Erzurumspor_vs_Antalyaspor.png",[Soccer] 2026-12-23 13:00 - Turkey - Turkish Cup - BB Erzurumspor vs Antalyaspor (A SPOR FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="A.SPOR.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Fatih_Karagumruk_vs_Rizespor.png",[Soccer] 2026-12-23 14:00 - Turkey - Turkish Cup - Fatih Karagümrük vs Rizespor (A SPOR FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ON.Sport.Plus.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Masry_vs_El_Gounah.png",[Soccer] 2026-12-23 15:00 - Egyptian Premier League - Al Masry vs El Gounah (ON Sport Plus HD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ON%20Sport%20Plus%20HD&code=eg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Cytavision.Sports.5.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/OFI_vs_Asteras_Tripolis.png",[Soccer] 2026-12-23 15:00 - Greece - Greek Cup - OFI vs Asteras Tripolis (Cytavision Sports 5 HD CY)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%205%20HD%20CY&code=cy&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Ahli_vs_Al_Nassr.png",[Soccer] 2026-12-23 16:00 - Saudi Arabia Super Cup Final - Al-Ahli vs Al Nassr (Polsat Sport 1 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
 #EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Ahli_vs_Al_Nassr.png",[Soccer] 2026-12-23 16:00 - Saudi Arabia Super Cup Final - Al-Ahli vs Al Nassr (Movistar Liga de Campeones FHD)
 https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="A.SPOR.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Alanyaspor_vs_1461_Trabzon_FK.png",[Soccer] 2026-12-23 16:00 - Turkey - Turkish Cup - Alanyaspor vs 1461 Trabzon FK (A SPOR FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="A.SPOR.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Galatasaray_vs_1984_Musspor.png",[Soccer] 2026-12-23 17:30 - Turkey - Turkish Cup - Galatasaray vs 1984 Muşspor (A SPOR FHD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=A%20SPOR%20FHD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Diema.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Olympiakos_Piraeus_vs_AEK_Athens.png",[Soccer] 2026-12-23 18:00 - Greece - Super League - Olympiakos Piraeus vs AEK Athens (Diema Sport 2 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Diema%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="CW.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Stanford_vs_Oregon_State.png",[NFL] 2026-12-23 00:30 - NCAAF - Stanford vs Oregon State (CW US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=CW%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.Ontario.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Antonio_Spurs_vs_Brooklyn_Nets.png",[Basketball] 2026-12-23 00:30 - NBA - San Antonio Spurs vs Brooklyn Nets (Sportsnet Ontario FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20Ontario%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet..East.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Antonio_Spurs_vs_Brooklyn_Nets.png",[Basketball] 2026-12-23 00:30 - NBA - San Antonio Spurs vs Brooklyn Nets (Sportsnet  East FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20%20East%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.One.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Chicago_Bulls_vs_Miami_Heat.png",[Basketball] 2026-12-23 00:30 - NBA - Chicago Bulls vs Miami Heat (Sportsnet One FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20One%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.One.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Golden_State_Warriors_vs_LA_Clippers.png",[Basketball] 2026-12-23 03:30 - NBA - Golden State Warriors vs LA Clippers (Sportsnet One FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20One%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet.Ontario.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Golden_State_Warriors_vs_LA_Clippers.png",[Basketball] 2026-12-23 03:30 - NBA - Golden State Warriors vs LA Clippers (Sportsnet Ontario FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20Ontario%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sportsnet..East.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Golden_State_Warriors_vs_LA_Clippers.png",[Basketball] 2026-12-23 03:30 - NBA - Golden State Warriors vs LA Clippers (Sportsnet  East FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20%20East%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.5.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Unicaja_Malaga_vs_Juventus_Utena.png",[Basketball] 2026-12-23 19:30 - Champions League - Unicaja Malaga vs Juventus Utena (Magenta Sport 5 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%205%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Willow.Cricket.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Adelaide_Strikers_vs_Sydney_Thunder.png",[Cricket] 2026-12-23 08:15 - Big Bash League - Adelaide Strikers vs Sydney Thunder (Willow Cricket HD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Willow%20Cricket%20HD&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Polsat.Sport.1.FHD.PL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Lechia_Tomaszow_Mazowiecki_vs_Siedlce.png",[Volleyball] 2026-12-23 19:30 - I. Liga - Lechia Tomaszow Mazowiecki vs Siedlce (Polsat Sport 1 FHD PL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Polsat%20Sport%201%20FHD%20PL&code=pl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Csm_Corona_Brasov_vs_BCMU_Arges_Pitesti.png",[Basketball] 2026-12-23 15:00 - Cupa Romaniei - Csm Corona Brasov vs BCMU Arges Pitesti (Prima Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/CS_Valcea_1924_Rm_Valcea_vs_Rapid_Bucaresti.png",[Basketball] 2026-12-23 17:00 - Cupa Romaniei - CS Valcea 1924 Rm Valcea vs Rapid Bucaresti (Prima Sport 2 FHD RO)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.4.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Galatasaray_vs_Cibona.png",[Basketball] 2026-12-23 17:00 - Champions League - Galatasaray vs Cibona (Magenta Sport 4 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%204%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crvena_zvezda_vs_Baskonia.png",[Basketball] 2026-12-23 19:00 - Euroleague - Crvena zvezda vs Baskonia (M+ Baloncesto HD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=es&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rigas_Zelli_vs_CB_San_Pablo_Burgos.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/ZSC_Lions_vs_Biel.png",[Hockey] 2026-12-23 18:45 - NLA - ZSC Lions vs Biel (TV4 Hockey SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.2.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/MT_Melsungen_vs_Rhein_Neckar.png",[Handball] 2026-12-23 19:00 - Handball-Bundesliga - MT Melsungen vs Rhein-Neckar (Sport 2 HD IL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20HD%20IL&code=il&user=cdnlivetv&plan=free

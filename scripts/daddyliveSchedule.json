@@ -2,7 +2,7 @@
     "Thursday 24th Dec 2026 - Schedule Time UK GMT": {
         "Merry Christmas\ud83c\udf84\ud83c\udf85": [
             {
-                "time": "08:13",
+                "time": "17:23",
                 "event": "\ud83e\udd8c\u26c4 Best Christmas Movies & TV Specials",
                 "channels": [
                     {
@@ -480,6 +480,10 @@
                     {
                         "channel_name": "ON Sport Plus Egypt",
                         "channel_id": "3"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
                     }
                 ]
             },
@@ -490,6 +494,10 @@
                     {
                         "channel_name": "Abu Dhabi Sports 1",
                         "channel_id": "600"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
                     }
                 ]
             },
@@ -500,6 +508,10 @@
                     {
                         "channel_name": "A Spor Turkey",
                         "channel_id": "1011"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     },
                     {
                         "channel_name": "Arena 3 Premium Serbia",
@@ -528,6 +540,10 @@
                         "channel_id": "1000"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
+                    },
+                    {
                         "channel_name": "Arena 2 Premium Serbia",
                         "channel_id": "135"
                     },
@@ -542,12 +558,26 @@
                 ]
             },
             {
+                "time": "17:30",
+                "event": "\u26bd Tanzania Ligi Kuu Bara : Dodoma Jiji vs Young Africans",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
+                    }
+                ]
+            },
+            {
                 "time": "18:00",
                 "event": "\u26bd Egyptian Premier League : Ceramica Cleopatra \ud83c\uddea\ud83c\uddec vs Al Ahly \ud83c\uddea\ud83c\uddec",
                 "channels": [
                     {
                         "channel_name": "ON Sport 1 Egypt",
                         "channel_id": "611"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
                     }
                 ]
             },
@@ -558,6 +588,10 @@
                     {
                         "channel_name": "ON Sport Max Egypt",
                         "channel_id": "4"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215"
                     }
                 ]
             },
@@ -568,6 +602,10 @@
                     {
                         "channel_name": "Arryadia",
                         "channel_id": "5"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
                     }
                 ]
             }
@@ -666,6 +704,46 @@
                     {
                         "channel_name": "DAZN UK",
                         "channel_id": "6"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
+                        "channel_name": "DAZN UK",
+                        "channel_id": "8"
+                    },
+                    {
+                        "channel_name": "DAZN UK",
+                        "channel_id": "9"
+                    },
+                    {
+                        "channel_name": "DAZN UK",
+                        "channel_id": "10"
+                    },
+                    {
+                        "channel_name": "DAZN UK",
+                        "channel_id": "11"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5040"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "6001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "3001"
                     }
                 ]
             }
@@ -890,7 +968,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "08:13",
+                "time": "17:23",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -900,7 +978,7 @@
                 ]
             },
             {
-                "time": "08:13",
+                "time": "17:23",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {

@@ -1,17 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Movistar.Liga.de.Campeones.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Ahli_vs_Al_Nassr.png",[Soccer] 2026-12-23 16:00 - Saudi Arabia Super Cup Final - Al-Ahli vs Al Nassr (Movistar Liga de Campeones FHD)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Movistar%20Liga%20de%20Campeones%20FHD&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Csm_Corona_Brasov_vs_BCMU_Arges_Pitesti.png",[Basketball] 2026-12-23 15:00 - Cupa Romaniei - Csm Corona Brasov vs BCMU Arges Pitesti (Prima Sport 2 FHD RO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Prima.Sport.2.FHD.RO" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/CS_Valcea_1924_Rm_Valcea_vs_Rapid_Bucaresti.png",[Basketball] 2026-12-23 17:00 - Cupa Romaniei - CS Valcea 1924 Rm Valcea vs Rapid Bucaresti (Prima Sport 2 FHD RO)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Prima%20Sport%202%20FHD%20RO&code=ro&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Magenta.Sport.4.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Galatasaray_vs_Cibona.png",[Basketball] 2026-12-23 17:00 - Champions League - Galatasaray vs Cibona (Magenta Sport 4 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%204%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crvena_zvezda_vs_Baskonia.png",[Basketball] 2026-12-23 19:00 - Euroleague - Crvena zvezda vs Baskonia (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=es&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="M+.Baloncesto.HD.ES" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rigas_Zelli_vs_CB_San_Pablo_Burgos.png",[Basketball] 2026-12-30 17:00 - EuroCup Basketball - Rīgas Zeļļi vs CB San Pablo Burgos (M+ Baloncesto HD ES)
-https://cdnlivetv.tv/api/v1/channels/player/?name=M%2B%20Baloncesto%20HD%20ES&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/ZSC_Lions_vs_Biel.png",[Hockey] 2026-12-23 18:45 - NLA - ZSC Lions vs Biel (TV4 Hockey SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.2.HD.IL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/MT_Melsungen_vs_Rhein_Neckar.png",[Handball] 2026-12-23 19:00 - Handball-Bundesliga - MT Melsungen vs Rhein-Neckar (Sport 2 HD IL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%202%20HD%20IL&code=il&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-28 00:00 - WWE -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NEWROZ.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-28 00:00 - WWE -  vs  (NEWROZ WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NEWROZ%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free

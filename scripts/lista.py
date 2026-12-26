@@ -1214,10 +1214,7 @@ def epg_merger():
 
     # URL dei file GZIP o XML da elaborare
     urls_gzip = [
-        'https://www.open-epg.com/files/italy1.xml',
-        'https://www.open-epg.com/files/italy2.xml',
-        'https://www.open-epg.com/files/italy3.xml',
-        'https://www.open-epg.com/files/italy4.xml',
+        'https://www.open-epg.com/files/italy.xml.gz',
         'https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz'
     ]
 

@@ -362,6 +362,10 @@
                         "channel_id": "36"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
                         "channel_name": "Sky Sports+",
                         "channel_id": "105"
                     },
@@ -394,6 +398,10 @@
                     {
                         "channel_name": "Sky Sports Main Event",
                         "channel_id": "38"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
                     },
                     {
                         "channel_name": "Arena 3 Premium Serbia",
@@ -992,6 +1000,10 @@
                     {
                         "channel_name": "DAZN USA",
                         "channel_id": "190"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
                     }
                 ]
             },
@@ -1002,6 +1014,10 @@
                     {
                         "channel_name": "DAZN USA",
                         "channel_id": "191"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
                     }
                 ]
             },
@@ -1126,12 +1142,86 @@
                 ]
             },
             {
+                "time": "11:00",
+                "event": "\u26bd Thailand \ud83c\uddf9\ud83c\udded - Thai League 1 \u2013 Buriram United \ud83c\uddf9\ud83c\udded vs Bangkok United \ud83c\uddf9\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    }
+                ]
+            },
+            {
+                "time": "12:00",
+                "event": "\u26bd Indonesia \ud83c\uddee\ud83c\udde9 - Liga 1 \u2013 PSS Sleman \ud83c\uddee\ud83c\udde9 vs Persija Jakarta \ud83c\uddee\ud83c\udde9",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
+                    }
+                ]
+            },
+            {
+                "time": "12:00",
+                "event": "\u26bd Indonesia \ud83c\uddee\ud83c\udde9 - Liga 1 \u2013 Persijap Jepara \ud83c\uddee\ud83c\udde9 vs PSM Makassar \ud83c\uddee\ud83c\udde9",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
+                    }
+                ]
+            },
+            {
+                "time": "12:00",
+                "event": "\u26bd Indonesia \ud83c\uddee\ud83c\udde9 - Liga 1 \u2013 Garudayaksa FC \ud83c\uddee\ud83c\udde9 vs Kalteng Putra \ud83c\uddee\ud83c\udde9",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
+                    }
+                ]
+            },
+            {
+                "time": "12:00",
+                "event": "\u26bd Thailand \ud83c\uddf9\ud83c\udded - Thai League 1 \u2013 Port FC \ud83c\uddf9\ud83c\udded vs Uthai Thani FC \ud83c\uddf9\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
+                    }
+                ]
+            },
+            {
+                "time": "12:15",
+                "event": "\u26bd Vietnam \ud83c\uddfb\ud83c\uddf3 - V.League 1 \u2013 Ho Chi Minh City FC \ud83c\uddfb\ud83c\uddf3 vs Truong Tuoi Dong Nai \ud83c\uddfb\ud83c\uddf3",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1208"
+                    }
+                ]
+            },
+            {
+                "time": "12:30",
+                "event": "\u26bd Thailand \ud83c\uddf9\ud83c\udded - Thai League 1 \u2013 PT Prachuap FC \ud83c\uddf9\ud83c\udded vs Ayutthaya United \ud83c\uddf9\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    }
+                ]
+            },
+            {
                 "time": "12:30",
                 "event": "\u26bd England - Premier League : Aston Villa \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f vs Leeds United \ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f",
                 "channels": [
                     {
                         "channel_name": "Hub Premier 1",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1209"
                     },
                     {
                         "channel_name": "USA Network",
@@ -1277,6 +1367,16 @@
             },
             {
                 "time": "12:30",
+                "event": "\u26bd Thailand \ud83c\uddf9\ud83c\udded - Thai League 1 \u2013 Chiangrai United \ud83c\uddf9\ud83c\udded vs Rayong FC \ud83c\uddf9\ud83c\udded",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
+                    }
+                ]
+            },
+            {
+                "time": "12:30",
                 "event": "\u26bd Belgium - Pro League : Club Brugge \ud83c\udde7\ud83c\uddea vs Sporting Charleroi \ud83c\udde7\ud83c\uddea",
                 "channels": [
                     {
@@ -1286,6 +1386,10 @@
                     {
                         "channel_name": "DAZN Belgium",
                         "channel_id": "3049"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
                     }
                 ]
             },
@@ -1296,6 +1400,10 @@
                     {
                         "channel_name": "5Sport Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215"
                     }
                 ]
             },
@@ -2378,6 +2486,10 @@
                         "channel_id": "598"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296"
+                    },
+                    {
                         "channel_name": "Sky Sports Mix UK",
                         "channel_id": "449"
                     },
@@ -2477,6 +2589,16 @@
             }
         ],
         "Tennis \ud83c\udfbe": [
+            {
+                "time": "10:30",
+                "event": "\ud83c\udfbe South Korea \ud83c\uddf0\ud83c\uddf7 - WTA The Six \u2013 Women's Tennis",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
+                    }
+                ]
+            },
             {
                 "time": "05:00",
                 "event": "\ud83c\udfbe Stars Tournament : Korea \u2013 Single Match, Semifinal \ud83c\uddf0\ud83c\uddf7",
@@ -3462,7 +3584,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "05:18",
+                "time": "12:48",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3472,7 +3594,7 @@
                 ]
             },
             {
-                "time": "05:18",
+                "time": "12:48",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {

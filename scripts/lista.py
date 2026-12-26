@@ -342,6 +342,34 @@ _WIKI_SEARCH_API = ('https://en.wikipedia.org/w/api.php?action=query&format=json
                     '&prop=pageimages|description&piprop=thumbnail|name&pithumbsize=1280'
                     '&pilicense=any&maxlag=5&gsrsearch=')
 _ESPN_SEARCH = 'https://site.web.api.espn.com/apis/search/v2?region=us&lang=en&limit=10&query='
+_ESPN_SPORTS = {
+    'soccer': 'soccer', 'basketball': 'basketball', 'american-football': 'football',
+    'ice-hockey': 'hockey', 'baseball': 'baseball', 'cricket': 'cricket',
+    'rugby': 'rugby', 'volleyball': 'volleyball',
+}
+_ESPN_CDN = 'https://a.espncdn.com/i/teamlogos/'
+_FLAG_CDN = 'https://flagcdn.com/w320/'
+_FLAG_COUNTRY = {
+    'italy': 'it', 'italia': 'it', 'france': 'fr', 'germany': 'de', 'deutschland': 'de',
+    'spain': 'es', 'espana': 'es', 'portugal': 'pt', 'netherlands': 'nl', 'holland': 'nl',
+    'belgium': 'be', 'poland': 'pl', 'polska': 'pl', 'turkey': 'tr', 'turkiye': 'tr',
+    'romania': 'ro', 'bulgaria': 'bg', 'croatia': 'hr', 'russia': 'ru', 'ukraine': 'ua',
+    'albania': 'al', 'england': 'gb', 'scotland': 'gb', 'wales': 'gb', 'united kingdom': 'gb',
+    'uk': 'gb', 'ireland': 'ie', 'greece': 'gr', 'czech republic': 'cz', 'czechia': 'cz',
+    'israel': 'il', 'serbia': 'rs', 'slovenia': 'si', 'bosnia': 'ba', 'macedonia': 'mk',
+    'north macedonia': 'mk', 'denmark': 'dk', 'sweden': 'se', 'norway': 'no', 'finland': 'fi',
+    'iceland': 'is', 'usa': 'us', 'us': 'us', 'united states': 'us', 'canada': 'ca',
+    'mexico': 'mx', 'brazil': 'br', 'brasil': 'br', 'argentina': 'ar', 'chile': 'cl',
+    'colombia': 'co', 'peru': 'pe', 'uruguay': 'uy', 'paraguay': 'py', 'bolivia': 'bo',
+    'ecuador': 'ec', 'venezuela': 've', 'australia': 'au', 'new zealand': 'nz',
+    'south africa': 'za', 'japan': 'jp', 'south korea': 'kr', 'korea': 'kr', 'north korea': 'kp',
+    'china': 'cn', 'india': 'in', 'pakistan': 'pk', 'indonesia': 'id', 'saudi arabia': 'sa',
+    'iran': 'ir', 'iraq': 'iq', 'qatar': 'qa', 'united arab emirates': 'ae', 'egypt': 'eg',
+    'morocco': 'ma', 'algeria': 'dz', 'tunisia': 'tn', 'nigeria': 'ng', 'senegal': 'sn',
+    'ghana': 'gh', 'cameroon': 'cm', 'ivory coast': 'ci', 'cote d ivoire': 'ci', 'hungary': 'hu',
+    'austria': 'at', 'switzerland': 'ch', 'costa rica': 'cr', 'honduras': 'hn', 'guatemala': 'gt',
+    'panama': 'pa', 'jamaica': 'jm', 'trinidad and tobago': 'tt', 'haiti': 'ht', 'curacao': 'cw',
+}
 _ESPN_COLLEGE = {
     'women': 'https://site.api.espn.com/apis/site/v2/sports/basketball/womens-college-basketball/teams?limit=500',
     'men': 'https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams?limit=500',
@@ -569,6 +597,23 @@ def _fetch_json(url, timeout=6):
     return None
 
 
+def _is_image_url(url, timeout=5):
+    """True se l'URL risponde 200 con Content-Type image/* (HEAD, GET in streaming come fallback)."""
+    headers = {'User-Agent': LOGO_UA}
+    try:
+        r = requests.head(url, headers=headers, timeout=timeout, allow_redirects=True)
+        if r.status_code == 200 and (r.headers.get('Content-Type') or '').lower().startswith('image/'):
+            return True
+        if r.status_code < 400:
+            return False
+        r = requests.get(url, headers=headers, timeout=timeout, stream=True)
+        ok = r.status_code == 200 and (r.headers.get('Content-Type') or '').lower().startswith('image/')
+        r.close()
+        return ok
+    except Exception:
+        return False
+
+
 def _cached_logo(name, sport):
     key = (_norm_name(name), sport)
     if key not in _LOGO_CACHE:
@@ -599,12 +644,16 @@ def _espn_team_logo(teams, name):
     return ''
 
 
-def _espn_search_team(name):
+def _espn_search_team(name, sport):
+    espn_sport = _ESPN_SPORTS.get(sport)
+    if not espn_sport:
+        return ''
     name = _alias_name(name)
-    q = [w for w in _norm_name(name).split() if len(w) >= 2]
+    query = re.sub(r'(?:\s+(?:W|U23|U21|U20|U19|U18|U17|II|B|2))+$', '', name, flags=re.I).strip() or name
+    q = [w for w in _norm_name(query).split() if len(w) >= 2]
     if not q:
         return ''
-    data = _fetch_json(_ESPN_SEARCH + urllib.parse.quote(name), 6)
+    data = _fetch_json(_ESPN_SEARCH + urllib.parse.quote(query), 6)
     if not data:
         return ''
     tries = 0
@@ -612,20 +661,25 @@ def _espn_search_team(name):
         if result.get('type') != 'team':
             continue
         for item in result.get('contents') or []:
-            if item.get('type') != 'team' or 'soccer' not in (item.get('sport') or '').lower():
+            if item.get('type') != 'team' or (item.get('sport') or '').lower() != espn_sport:
                 continue
             tokens = set(_norm_name(item.get('displayName', '')).split())
             if not all(w in tokens for w in q):
                 continue
             m = re.search(r'~t:(\d+)', item.get('uid') or '')
-            slug = item.get('defaultLeagueSlug')
-            if not m or not slug:
+            if not m:
                 continue
+            slug = item.get('defaultLeagueSlug')
             tries += 1
             if tries > 2:
                 return ''
+            if not slug:
+                cdn = f'{_ESPN_CDN}{espn_sport}/500/{m.group(1)}.png'
+                if _is_image_url(cdn):
+                    return cdn
+                continue
             detail = _fetch_json(
-                'https://site.api.espn.com/apis/site/v2/sports/soccer/' +
+                'https://site.api.espn.com/apis/site/v2/sports/' + espn_sport + '/' +
                 urllib.parse.quote(slug) + '/teams/' + m.group(1), 6
             )
             if detail:
@@ -633,6 +687,14 @@ def _espn_search_team(name):
                 if logos and logos[0].get('href'):
                     return logos[0]['href']
     return ''
+
+
+def _youth_flag_logo(name):
+    m = re.match(r'^(.*?)\s+(?:(W|Women)\s+)?U(1[7-9]|2[0-3])$', str(name or ''), re.I)
+    if not m:
+        return ''
+    cc = _FLAG_COUNTRY.get(_norm_name(m.group(1)))
+    return f'{_FLAG_CDN}{cc}.png' if cc else ''
 
 
 def _espn_league_teams(slug):
@@ -923,9 +985,9 @@ def resolve_team_logo(team_name, event_name='', category=''):
     if cached is not None:
         return cached
 
-    logo = ''
-    if sport == 'soccer':
-        logo = _espn_search_team(name)
+    logo = _youth_flag_logo(name)
+    if not logo and sport in _ESPN_SPORTS:
+        logo = _espn_search_team(name, sport)
     if not logo and sport == 'soccer' and 'college soccer' in ((category or '') + ' ' + (event_name or '')).lower():
         key = 'women' if 'women' in ((category or '') + ' ' + (event_name or '')).lower() else 'men'
         logo = _espn_team_logo(_espn_college_soccer_teams(key), name)
@@ -2116,6 +2178,8 @@ VAVOO_FALLBACK_URLS = [
 
 VAVOO_MHUB_CATALOG = "https://geil.to/live/catalog/live/channels.json"
 
+VAVOO_LOGO_BASE = "https://vavoo.net"
+
 
 def vavoo_mhub_page(cursor=None, attempts=3, group=None):
     """Una pagina del catalogo geil.to: 3 tentativi con backoff. None se non arriva JSON valido."""
@@ -2169,7 +2233,15 @@ def vavoo_mhub_channels(group=None):
                 continue
             seen_urls.add(url)
             seen_keys.add(key)
-            channels.append({"name": name, "url": url, "group": grp})
+            logo_path = (item.get("images") or {}).get("logo") or ""
+            if logo_path.startswith(("http://", "https://")):
+                logo = logo_path
+            elif logo_path:
+                logo = f"{VAVOO_LOGO_BASE}/{logo_path.lstrip('/')}"
+            else:
+                logo = ""
+            tvg = (item.get("ids") or {}).get("tvg") or ""
+            channels.append({"name": name, "url": url, "group": grp, "logo": logo, "tvg": tvg})
         cursor = r.get("nextCursor")
         if not cursor or cursor == prev_cursor:
             break
@@ -2793,8 +2865,8 @@ def italy_channels():
                         channels_by_category[category] = []
                     
                     # USA IL NOME MODIFICATO PER RICERCA LOGO E TVG-ID
-                    logo = logos.get(name_for_lookup.lower(), "") or ch.get("logo", "")
-                    tvg_id = tvg_id_map.get(normalize_channel_name(name_for_lookup), "")
+                    logo = ch.get("logo", "") or logos.get(name_for_lookup.lower(), "")
+                    tvg_id = ch.get("tvg", "") or tvg_id_map.get(normalize_channel_name(name_for_lookup), "")
                     
                     channels_by_category[category].append({
                         "name": display_name,      # Nome modificato per display
@@ -3119,8 +3191,9 @@ def world_channels_generator():
                     channels_by_category[category] = []
                 cache_key = (category, name)
                 if cache_key not in logo_cache:
-                    logo_cache[cache_key] = world_logo(name, category, by_country, by_country_nospace) or ch.get("logo", "")
-                channels_by_category[category].append((name, url, logo_cache[cache_key]))
+                    logo_cache[cache_key] = world_logo(name, category, by_country, by_country_nospace)
+                logo = ch.get("logo", "") or logo_cache[cache_key]
+                channels_by_category[category].append((name, url, logo, ch.get("tvg", "")))
         
         # Salva nel file M3U (atomico e solo se ci sono canali: un errore non tronca la lista)
         target = os.path.join(output_dir, filename)
@@ -3136,9 +3209,10 @@ def world_channels_generator():
                 # Aggiungi un commento per la categoria
                 f.write(f"\n# {category.upper()}\n")
                 
-                for name, url, logo in channel_list:
+                for name, url, logo, tvg in channel_list:
+                    tvg_id_attr = f' tvg-id="{tvg}"' if tvg else ''
                     logo_attr = f' tvg-logo="{logo}"' if logo else ''
-                    f.write(f'#EXTINF:-1{logo_attr} group-title="{category}",{name}\n{url}\n')
+                    f.write(f'#EXTINF:-1{tvg_id_attr}{logo_attr} group-title="{category}",{name}\n{url}\n')
         
         os.replace(tmp_path, target)
         print(f"Playlist M3U salvata in: {target}")

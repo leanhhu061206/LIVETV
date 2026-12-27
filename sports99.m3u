@@ -1,43 +1,15 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="TNT.Sports.1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Adelaide_United_vs_Central_Coast_Mariners.png",[Soccer] 2026-12-27 09:00 - Australia - A-League Men - Adelaide United vs Central Coast Mariners (TNT Sports 1 HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.3.FHD.TR.(Yedek2)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Coventry_City_vs_Chelsea.png",[Soccer] 2026-12-27 14:00 - England - Premier League - Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 3 FHD TR (Yedek2))
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%203%20FHD%20TR%20(Yedek2)&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.TV.2.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AVS_vs_Porto_II.png",[Soccer] 2026-12-27 14:00 - Portugal - Segunda Liga - AVS vs Porto II (Sport TV 2 HD PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20HD%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Spor.Smart.HD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Al_Nassr_vs_Al_Wasl.png",[Soccer] 2026-12-27 16:00 - Asia - AFC Champions League Elite - Al Nassr vs Al Wasl (Spor Smart HD TR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Spor%20Smart%20HD%20TR&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.3.FHD.TR.(Yedek2)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-27 16:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 3 FHD TR (Yedek2))
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%203%20FHD%20TR%20(Yedek2)&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.TV.2.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Felgueiras_1932_vs_Academica.png",[Soccer] 2026-12-27 18:00 - Portugal - Segunda Liga - Felgueiras 1932 vs Académica (Sport TV 2 HD PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20HD%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="beIN.SPORTS.3.FHD.TR.(Yedek2)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 3 FHD TR (Yedek2))
-https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%203%20FHD%20TR%20(Yedek2)&code=tr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.Mix.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-mix-hd-uk.webp",[NFL] 2026-12-27 18:00 - NFL -  vs  (Sky Sports Mix HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Mix%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.TV.2.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Oklahoma_City_Thunder_vs_Houston_Rockets.png",[Basketball] 2026-12-27 20:30 - NBA - Oklahoma City Thunder vs Houston Rockets (Sport TV 2 HD PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20HD%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_U20_vs_Finland_U20.png",[Hockey] 2026-12-27 01:30 - World Championship U20 - Germany U20 vs Finland U20 (NHL Network US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="DF1.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/ERC_Ingolstadt_vs_Red_Bull_Munchen.png",[Hockey] 2026-12-27 15:30 - Germany - DEL - ERC Ingolstadt vs Red Bull München (DF1 DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=DF1%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Latvia_U20_vs_Czech_Republic_U20.png",[Hockey] 2026-12-27 18:00 - World Championship U20 - Latvia U20 vs Czech Republic U20 (NHL Network US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Philadelphia_Flyers_vs_Chicago_Blackhawks.png",[Hockey] 2026-12-27 20:00 - NHL - Philadelphia Flyers vs Chicago Blackhawks (ESPN 2 HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Max.Sport.3.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Philadelphia_Flyers_vs_Chicago_Blackhawks.png",[Hockey] 2026-12-27 20:00 - NHL - Philadelphia Flyers vs Chicago Blackhawks (Max Sport 3 HD BG)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%203%20HD%20BG&code=bg&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Slovakia_U20_vs_Sweden_U20.png",[Hockey] 2026-12-27 20:30 - World Championship U20 - Slovakia U20 vs Sweden U20 (NHL Network US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="NHL.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Switzerland_U20_vs_Norway_U20.png",[Hockey] 2026-12-27 23:00 - World Championship U20 - Switzerland U20 vs Norway U20 (NHL Network US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20US&code=us&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="ESPN.2.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Edmonton_Oilers_vs_Columbus_Blue_Jackets.png",[Hockey] 2026-12-27 23:00 - NHL - Edmonton Oilers vs Columbus Blue Jackets (ESPN 2 HD NL)
-https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20HD%20NL&code=nl&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sport.TV.4..PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/portugal/sport-tv-4-pt.webp",[Motorsport] 2026-12-27 18:00 - Motorsport -  vs  (Sport TV 4  PT)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%204%20%20PT&code=pt&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TNT.Sports.1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Australia_vs_New_Zealand.png",[Cricket] 2026-12-27 23:30 - 3rd Test | Day 3 - Australia vs New Zealand (TNT Sports 1 HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TNT%20Sports%201%20HD%20UK&code=gb&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="DF1.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Oldenburg_W_vs_Blomberg_Lippe_W.png",[Handball] 2026-12-27 13:30 - Bundesliga Women - Oldenburg W vs Blomberg-Lippe W (DF1 DE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=DF1%20DE&code=de&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="Sky.Sports.F1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-f1-hd-uk.webp",[Darts] 2026-12-27 19:00 - Darts -  vs  (Sky Sports F1 HD UK)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20F1%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Coventry_City_vs_Chelsea.png",[Soccer] 2026-12-27 14:00 - England - Premier League - Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Manchester_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-27 16:30 - England - Premier League - Manchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_Arsenal.png",[Soccer] 2026-12-27 19:00 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Kansas_City_Chiefs_vs_San_Francisco_49ers.png",[NFL] 2026-12-27 21:25 - NFL - Kansas City Chiefs vs San Francisco 49ers (Sky Sports Golf UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="V.Sport.Premium.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Edmonton_Oilers_vs_Columbus_Blue_Jackets.png",[Hockey] 2026-12-27 23:00 - NHL - Edmonton Oilers vs Columbus Blue Jackets (V Sport Premium SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=V%20Sport%20Premium%20SE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Boston_Common_vs_Motor_City.png",[Golf] 2026-12-27 18:00 - TGL - Boston Common vs Motor City (Sky Sports Golf UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Jupiter_Links_vs_Los_Angeles.png",[Golf] 2026-12-27 20:00 - TGL - Jupiter Links vs Los Angeles (Sky Sports Golf UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20UK&code=gb&user=cdnlivetv&plan=free

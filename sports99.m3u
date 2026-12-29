@@ -1,3 +1,5 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Match.Football.3.RU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_CP.png",[Soccer] 2026-12-29 20:45 - Portugal - Primeira Liga - Benfica vs Sporting CP (Match Football 3 RU)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Match%20Football%203%20RU&code=ru&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Magenta.Sport.1.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_CP.png",[Soccer] 2026-12-29 20:45 - Portugal - Primeira Liga - Benfica vs Sporting CP (Magenta Sport 1 HD GR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%201%20HD%20GR&code=gr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Leksands_vs_Vasteras.png",[Hockey] 2026-12-29 18:00 - Sweden - HockeyAllsvenskan - Leksands vs Vasteras (TV4 Hockey SE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free

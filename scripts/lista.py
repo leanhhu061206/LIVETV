@@ -2733,12 +2733,11 @@ def italy_channels():
         "Rai": ["rai"],
         "Mediaset": ["twenty seven", "twentyseven", "mediaset", "italia 1", "italia 2", "canale 5", "la 5", "cine 34", "top crime", "iris", "focus", "rete 4"],
         "Sport": ["inter", "milan", "lazio", "calcio", "tennis", "sport", "sportitalia", "trsport", "sports", "super tennis", "supertennis", "dazn", "eurosport", "sky sport", "rai sport"],
-        "Film - Serie TV": ["crime", "primafila", "cinema", "movie", "film", "serie", "hbo", "fox", "rakuten", "atlantic"],
-        "News": ["news", "tg", "rai news", "sky tg", "tgcom", "euronews"],
+        "Cinema": ["crime", "primafila", "cinema", "movie", "film", "serie", "hbo", "fox", "rakuten", "atlantic"],
+        "Notizie": ["news", "tg", "rai news", "sky tg", "tgcom", "euronews"],
         "Bambini": ["frisbee", "super!", "fresbee", "k2", "cartoon", "boing", "nick", "disney", "baby", "rai yoyo", "cartoonito"],
-        "Documentari": ["documentaries", "discovery", "geo", "history", "nat geo", "nature", "arte", "documentary"],
         "Musica": ["deejay", "rds", "hits", "rtl", "mtv", "vh1", "radio", "music", "kiss", "kisskiss", "m2o", "fm"],
-        "Altro": ["real time"]
+        "Intrattenimento": ["documentaries", "discovery", "geo", "history", "nat geo", "nature", "arte", "documentary", "real time"]
     }
 
     def classify_channel(name):
@@ -2755,7 +2754,7 @@ def italy_channels():
                     pattern = r'\b' + re.escape(word) + r'\b'
                     if re.search(pattern, name_lower):
                         return category
-        return "Altro"
+        return "Intrattenimento"
 
     def get_channels():
         all_channels = vavoo_mhub_channels(group="Italy")

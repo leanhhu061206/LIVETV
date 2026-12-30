@@ -1,5 +1,21 @@
 {
     "Wednesday 30th Dec 2026 - Schedule Time UK GMT": {
+        "PPV Events": [
+            {
+                "time": "17:30",
+                "event": "\ud83c\udfc1 Tulsa Shootout",
+                "channels": [
+                    {
+                        "channel_name": "Floracing PPV",
+                        "channel_id": "201"
+                    },
+                    {
+                        "channel_name": "Floracing PPV",
+                        "channel_id": "5040"
+                    }
+                ]
+            }
+        ],
         "Upcoming Events": [
             {
                 "time": "08:30",
@@ -370,6 +386,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "105"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1244"
                     }
                 ]
             },
@@ -380,6 +400,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "106"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1241"
                     }
                 ]
             },
@@ -390,6 +414,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "107"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1240"
                     }
                 ]
             },
@@ -400,6 +428,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "108"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1242"
                     }
                 ]
             },
@@ -410,6 +442,10 @@
                     {
                         "channel_name": "SPFL Feed",
                         "channel_id": "109"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1243"
                     }
                 ]
             }
@@ -542,12 +578,26 @@
                 ]
             },
             {
+                "time": "17:45",
+                "event": "\u26bd Israel Ligat ha'Al : Hapoel Haifa vs Netanya",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1212"
+                    }
+                ]
+            },
+            {
                 "time": "18:00",
                 "event": "\u26bd Israel - Ligat Ha'Al : Hapoel Ramat Gan \ud83c\uddee\ud83c\uddf1 vs Hapoel Tel Aviv \ud83c\uddee\ud83c\uddf1",
                 "channels": [
                     {
                         "channel_name": "Sport 4 Israel",
                         "channel_id": "143"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1213"
                     }
                 ]
             },
@@ -558,6 +608,10 @@
                     {
                         "channel_name": "Benfica TV Portugal",
                         "channel_id": "380"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1222"
                     }
                 ]
             },
@@ -568,6 +622,20 @@
                     {
                         "channel_name": "Sport TV6 Portugal",
                         "channel_id": "291"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1221"
+                    }
+                ]
+            },
+            {
+                "time": "18:00",
+                "event": "\u26bd Morocco Botola Pro : Wydad AC vs FAR Rabat",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1220"
                     }
                 ]
             },
@@ -578,6 +646,10 @@
                     {
                         "channel_name": "Sport TV3 Portugal",
                         "channel_id": "454"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1252"
                     }
                 ]
             },
@@ -588,6 +660,10 @@
                     {
                         "channel_name": "Sport 5 Israel",
                         "channel_id": "144"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1223"
                     }
                 ]
             },
@@ -608,6 +684,10 @@
                     {
                         "channel_name": "Hub Premier 1",
                         "channel_id": "1"
+                    },
+                    {
+                        "channel_name": "Peacock Goal Rush",
+                        "channel_id": "172"
                     },
                     {
                         "channel_name": "Sky Sport 8 NZ",
@@ -636,6 +716,14 @@
                     {
                         "channel_name": "Arena Sport 2 Croatia",
                         "channel_id": "433"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5020"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2007"
                     }
                 ]
             },
@@ -646,6 +734,10 @@
                     {
                         "channel_name": "Hub Premier",
                         "channel_id": "2"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1238"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -690,6 +782,30 @@
                     {
                         "channel_name": "beIN Sports HD 7",
                         "channel_id": "97"
+                    },
+                    {
+                        "channel_name": "Sky Sports Tennis UK",
+                        "channel_id": "3006"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5012"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5043"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5032"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2002"
                     }
                 ]
             },
@@ -700,6 +816,10 @@
                     {
                         "channel_name": "Hub Premier",
                         "channel_id": "3"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1237"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -744,6 +864,30 @@
                     {
                         "channel_name": "beIN Sports HD 6",
                         "channel_id": "96"
+                    },
+                    {
+                        "channel_name": "Sky Sports Golf UK",
+                        "channel_id": "3007"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5013"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5044"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5033"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4005"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2003"
                     }
                 ]
             },
@@ -754,6 +898,10 @@
                     {
                         "channel_name": "Hub Premier 2",
                         "channel_id": "4"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1235"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -862,6 +1010,34 @@
                     {
                         "channel_name": "Sport 3 Israel",
                         "channel_id": "142"
+                    },
+                    {
+                        "channel_name": "Sky Sports Football UK",
+                        "channel_id": "3005"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5014"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5045"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5046"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5030"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4004"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2004"
                     }
                 ]
             },
@@ -872,6 +1048,10 @@
                     {
                         "channel_name": "Hub Premier 5",
                         "channel_id": "5"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1234"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -952,6 +1132,34 @@
                     {
                         "channel_name": "Sport 2 Israel",
                         "channel_id": "141"
+                    },
+                    {
+                        "channel_name": "Sky Sports Main Event",
+                        "channel_id": "3001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5015"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5047"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5048"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5031"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4003"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2005"
                     }
                 ]
             },
@@ -962,6 +1170,10 @@
                     {
                         "channel_name": "Hub Premier 4",
                         "channel_id": "6"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1236"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1030,6 +1242,30 @@
                     {
                         "channel_name": "beIN Sports HD 5",
                         "channel_id": "95"
+                    },
+                    {
+                        "channel_name": "Hub Premier 4",
+                        "channel_id": "3004"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5016"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5049"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5034"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2006"
                     }
                 ]
             },
@@ -1040,6 +1276,10 @@
                     {
                         "channel_name": "Viaplay Sports 1 UK",
                         "channel_id": "451"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1239"
                     },
                     {
                         "channel_name": "Premier Sports 1 Ireland",
@@ -1084,6 +1324,24 @@
                     {
                         "channel_name": "MagentaSport 1 Greece",
                         "channel_id": "622"
+                    },
+                    {
+                        "channel_name": "Viaplay Sports 1 UK",
+                        "channel_id": "3008"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5050"
+                    }
+                ]
+            },
+            {
+                "time": "20:00",
+                "event": "\u26bd Morocco Botola Pro : Difaa El Jadidi vs Maghreb Fez",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1226"
                     }
                 ]
             },
@@ -1094,6 +1352,10 @@
                     {
                         "channel_name": "Hub Premier 6",
                         "channel_id": "7"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1245"
                     },
                     {
                         "channel_name": "USA Network",
@@ -1190,6 +1452,38 @@
                     {
                         "channel_name": "Sport 4 Israel",
                         "channel_id": "143"
+                    },
+                    {
+                        "channel_name": "USA Network",
+                        "channel_id": "3010"
+                    },
+                    {
+                        "channel_name": "Sky Sports Premier League UK",
+                        "channel_id": "3002"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5017"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5051"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5052"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5035"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4007"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2008"
                     }
                 ]
             },
@@ -1200,6 +1494,10 @@
                     {
                         "channel_name": "Hub Premier 3",
                         "channel_id": "8"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1246"
                     },
                     {
                         "channel_name": "Peacock USA",
@@ -1264,6 +1562,30 @@
                     {
                         "channel_name": "beIN Sports MENA English 2",
                         "channel_id": "90"
+                    },
+                    {
+                        "channel_name": "Sky Sports Cricket UK",
+                        "channel_id": "3003"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5018"
+                    },
+                    {
+                        "channel_name": "Backup Stream UHD",
+                        "channel_id": "5053"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5036"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "4006"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2009"
                     }
                 ]
             },
@@ -1274,6 +1596,14 @@
                     {
                         "channel_name": "Sport TV1 Portugal",
                         "channel_id": "49"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1251"
+                    },
+                    {
+                        "channel_name": "Sport TV1 Portugal",
+                        "channel_id": "3021"
                     }
                 ]
             },
@@ -1392,6 +1722,14 @@
                     {
                         "channel_name": "Tennis HD Stream",
                         "channel_id": "1100"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296"
                     }
                 ]
             },
@@ -1402,6 +1740,14 @@
                     {
                         "channel_name": "Tennis HD Stream",
                         "channel_id": "1101"
+                    },
+                    {
+                        "channel_name": "Tennis Stream",
+                        "channel_id": "1507"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1296"
                     }
                 ]
             }
@@ -1498,6 +1844,10 @@
                     {
                         "channel_name": "ESPN USA",
                         "channel_id": "44"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1225"
                     },
                     {
                         "channel_name": "TSN3",
@@ -1750,6 +2100,10 @@
                         "channel_id": "634"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1211"
+                    },
+                    {
                         "channel_name": "Sport TV3 Portugal",
                         "channel_id": "454"
                     },
@@ -1794,6 +2148,10 @@
                         "channel_id": "20"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1210"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto Spain",
                         "channel_id": "25"
                     },
@@ -1824,6 +2182,10 @@
                     {
                         "channel_name": "5 PLUS Israel",
                         "channel_id": "145"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 303",
+                        "channel_id": "3011"
                     }
                 ]
             },
@@ -1834,6 +2196,10 @@
                     {
                         "channel_name": "Magenta Sport 306",
                         "channel_id": "21"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1228"
                     },
                     {
                         "channel_name": "M+ Baloncesto 4 Spain",
@@ -1870,6 +2236,10 @@
                         "channel_id": "22"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1229"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 5 Spain",
                         "channel_id": "27"
                     },
@@ -1880,6 +2250,10 @@
                     {
                         "channel_name": "Arena Sport 8 Serbia",
                         "channel_id": "943"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 305",
+                        "channel_id": "3013"
                     }
                 ]
             },
@@ -1892,6 +2266,10 @@
                         "channel_id": "23"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1230"
+                    },
+                    {
                         "channel_name": "M+ Baloncesto 2 Spain",
                         "channel_id": "18"
                     },
@@ -1902,6 +2280,10 @@
                     {
                         "channel_name": "Arena Sport 7 Serbia",
                         "channel_id": "942"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 318",
+                        "channel_id": "3014"
                     }
                 ]
             },
@@ -1912,6 +2294,10 @@
                     {
                         "channel_name": "Magenta Sport 307",
                         "channel_id": "24"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1231"
                     },
                     {
                         "channel_name": "M+ Baloncesto 3 Spain",
@@ -1940,6 +2326,20 @@
                     {
                         "channel_name": "5 PLUS Israel",
                         "channel_id": "145"
+                    }
+                ]
+            },
+            {
+                "time": "19:45",
+                "event": "\ud83c\udfc0 EuroLeague : Lyon Villeurbanne vs Olympiakos Piraus",
+                "channels": [
+                    {
+                        "channel_name": "Magenta Sport",
+                        "channel_id": "3012"
+                    },
+                    {
+                        "channel_name": "Nova Sports Prime Greece",
+                        "channel_id": "3023"
                     }
                 ]
             }
@@ -3322,6 +3722,18 @@
                     {
                         "channel_name": "Arena Sport 5 Serbia",
                         "channel_id": "940"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
                     }
                 ]
             },
@@ -3332,6 +3744,18 @@
                     {
                         "channel_name": "Sky Sports F1 UK",
                         "channel_id": "60"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
+                    },
+                    {
+                        "channel_name": "PDC TV HD",
+                        "channel_id": "5000"
+                    },
+                    {
+                        "channel_name": "PDC TV SD",
+                        "channel_id": "5001"
                     },
                     {
                         "channel_name": "Sky Sports Main Event",
@@ -3372,6 +3796,18 @@
                     {
                         "channel_name": "Arena Sport 5 Serbia",
                         "channel_id": "940"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5041"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "2001"
+                    },
+                    {
+                        "channel_name": "Backup Stream",
+                        "channel_id": "5011"
                     }
                 ]
             }
@@ -3446,7 +3882,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "12:50",
+                "time": "19:17",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3456,7 +3892,7 @@
                 ]
             },
             {
-                "time": "12:50",
+                "time": "19:17",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3508,6 +3944,10 @@
                     {
                         "channel_name": "Oneplay Sport 2 CZ",
                         "channel_id": "1028"
+                    },
+                    {
+                        "channel_name": "Oneplay Sport 2 CZ",
+                        "channel_id": "3045"
                     }
                 ]
             },
@@ -3548,6 +3988,10 @@
                     {
                         "channel_name": "OnePlay MD6 CZ",
                         "channel_id": "1053"
+                    },
+                    {
+                        "channel_name": "OnePlay MD6 CZ",
+                        "channel_id": "3046"
                     }
                 ]
             },
@@ -3558,6 +4002,10 @@
                     {
                         "channel_name": "OnePlay MD5 CZ",
                         "channel_id": "1042"
+                    },
+                    {
+                        "channel_name": "OnePlay MD5 CZ",
+                        "channel_id": "3047"
                     }
                 ]
             },
@@ -3628,6 +4076,10 @@
                     {
                         "channel_name": "Magenta Sport 301",
                         "channel_id": "29"
+                    },
+                    {
+                        "channel_name": "Magenta Sport 301",
+                        "channel_id": "3016"
                     }
                 ]
             },
@@ -3650,6 +4102,10 @@
                     {
                         "channel_name": "NHL Network USA",
                         "channel_id": "663"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1224"
                     },
                     {
                         "channel_name": "SVT24 Sweden",
@@ -3708,6 +4164,14 @@
                     {
                         "channel_name": "TV4 Sport Live 4 Sweden",
                         "channel_id": "706"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1215"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 4 Sweden",
+                        "channel_id": "3064"
                     }
                 ]
             },
@@ -3718,6 +4182,14 @@
                     {
                         "channel_name": "TV4 Sportkanalen Sweden",
                         "channel_id": "707"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1218"
+                    },
+                    {
+                        "channel_name": "TV4 Sportkanalen Sweden",
+                        "channel_id": "3066"
                     }
                 ]
             },
@@ -3728,6 +4200,14 @@
                     {
                         "channel_name": "TV4 Sport Live 1 Sweden",
                         "channel_id": "703"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1216"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 1 Sweden",
+                        "channel_id": "3061"
                     }
                 ]
             },
@@ -3740,8 +4220,16 @@
                         "channel_id": "704"
                     },
                     {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1214"
+                    },
+                    {
                         "channel_name": "Sport 1 CZ",
                         "channel_id": "1034"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 2 Sweden",
+                        "channel_id": "3062"
                     }
                 ]
             },
@@ -3752,6 +4240,14 @@
                     {
                         "channel_name": "TV4 Hockey Sweden",
                         "channel_id": "700"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1219"
+                    },
+                    {
+                        "channel_name": "TV4 Hockey Sweden",
+                        "channel_id": "3065"
                     }
                 ]
             },
@@ -3762,6 +4258,24 @@
                     {
                         "channel_name": "TV4 Sport Live 3 Sweden",
                         "channel_id": "705"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1217"
+                    },
+                    {
+                        "channel_name": "TV4 Sport Live 3 Sweden",
+                        "channel_id": "3063"
+                    }
+                ]
+            },
+            {
+                "time": "18:00",
+                "event": "\ud83c\udfd2 Sweden - SHL : Leksands IF vs Kalmar HC",
+                "channels": [
+                    {
+                        "channel_name": "TV4 Sport Live 3 Sweden",
+                        "channel_id": "3067"
                     }
                 ]
             }

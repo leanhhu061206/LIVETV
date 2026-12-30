@@ -1,5 +1,205 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="Magenta.Sport.1.HD.GR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_CP.png",[Soccer] 2026-12-29 20:45 - Portugal - Primeira Liga - Benfica vs Sporting CP (Magenta Sport 1 HD GR)
-https://cdnlivetv.tv/api/v1/channels/player/?name=Magenta%20Sport%201%20HD%20GR&code=gr&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TV4.Hockey.SE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Leksands_vs_Vasteras.png",[Hockey] 2026-12-29 18:00 - Sweden - HockeyAllsvenskan - Leksands vs Vasteras (TV4 Hockey SE)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TV4%20Hockey%20SE&code=se&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Hull_City_vs_Leeds_United.png",[Soccer] 2026-12-29 19:30 - England - Premier League - Hull City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leeds United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tottenham_Hotspur_vs_Brighton_amp_Hove_Albion.png",[Soccer] 2026-12-29 19:30 - England - Premier League - Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 4 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Mix.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tottenham_Hotspur_vs_Brighton_amp_Hove_Albion.png",[Soccer] 2026-12-29 19:30 - England - Premier League - Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport Mix FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Mix%20FHD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.FHD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Tottenham_Hotspur_vs_Brighton_amp_Hove_Albion.png",[Soccer] 2026-12-29 19:30 - England - Premier League - Tottenham Hotspur 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brighton &amp; Hove Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 2 FHD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FHD%20TR&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Millwall_vs_Portsmouth.png",[Soccer] 2026-12-29 19:45 - England - Championship - Millwall 󠁧󠁢󠁥󠁮󠁧󠁿 vs Portsmouth 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/West_Bromwich_Albion_vs_Preston_North_End.png",[Soccer] 2026-12-29 19:45 - England - Championship - West Bromwich Albion 󠁧󠁢󠁥󠁮󠁧󠁿 vs Preston North End 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Watford_vs_Wolverhampton_Wanderers.png",[Soccer] 2026-12-29 19:45 - England - Championship - Watford 󠁧󠁢󠁥󠁮󠁧󠁿 vs Wolverhampton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Swansea_City_vs_Queens_Park_Rangers.png",[Soccer] 2026-12-29 19:45 - England - Championship - Swansea City 󠁧󠁢󠁷󠁬󠁳󠁿 vs Queens Park Rangers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Norwich_City_vs_Charlton_Athletic.png",[Soccer] 2026-12-29 19:45 - England - Championship - Norwich City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Charlton Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Middlesbrough_vs_Bolton_Wanderers.png",[Soccer] 2026-12-29 19:45 - England - Championship - Middlesbrough 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bolton Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Derby_County_vs_Sheffield_United.png",[Soccer] 2026-12-29 19:45 - England - Championship - Derby County 󠁧󠁢󠁥󠁮󠁧󠁿 vs Sheffield United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bristol_City_vs_Stoke_City.png",[Soccer] 2026-12-29 19:45 - England - Championship - Bristol City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Stoke City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Burnley_vs_Lincoln_City.png",[Soccer] 2026-12-29 19:45 - England - Championship - Burnley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Lincoln City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/AFC_Wimbledon_vs_Luton_Town.png",[Soccer] 2026-12-29 19:45 - England - League One - AFC Wimbledon 󠁧󠁢󠁥󠁮󠁧󠁿 vs Luton Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Barnsley_vs_Burton_Albion.png",[Soccer] 2026-12-29 19:45 - England - League One - Barnsley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Burton Albion 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Blackpool_vs_Bradford_City.png",[Soccer] 2026-12-29 19:45 - England - League One - Blackpool 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bradford City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Bromley_vs_Oxford_United.png",[Soccer] 2026-12-29 19:45 - England - League One - Bromley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Oxford United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Cambridge_United_vs_Doncaster_Rovers.png",[Soccer] 2026-12-29 19:45 - England - League One - Cambridge United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Doncaster Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Leyton_Orient_vs_Leicester_City.png",[Soccer] 2026-12-29 19:45 - England - League One - Leyton Orient 󠁧󠁢󠁥󠁮󠁧󠁿 vs Leicester City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Plymouth_Argyle_vs_Milton_Keynes_Dons.png",[Soccer] 2026-12-29 19:45 - England - League One - Plymouth Argyle 󠁧󠁢󠁥󠁮󠁧󠁿 vs Milton Keynes Dons 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Sheffield_Wednesday_vs_Mansfield_Town.png",[Soccer] 2026-12-29 19:45 - England - League One - Sheffield Wednesday 󠁧󠁢󠁥󠁮󠁧󠁿 vs Mansfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Stockport_County_vs_Huddersfield_Town.png",[Soccer] 2026-12-29 19:45 - England - League One - Stockport County 󠁧󠁢󠁥󠁮󠁧󠁿 vs Huddersfield Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Wigan_Athletic_vs_Notts_County.png",[Soccer] 2026-12-29 19:45 - England - League One - Wigan Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 vs Notts County 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Wycombe_Wanderers_vs_Stevenage.png",[Soccer] 2026-12-29 19:45 - England - League One - Wycombe Wanderers 󠁧󠁢󠁥󠁮󠁧󠁿 vs Stevenage 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Accrington_Stanley_vs_Rotherham_United.png",[Soccer] 2026-12-29 19:45 - England - League Two - Accrington Stanley 󠁧󠁢󠁥󠁮󠁧󠁿 vs Rotherham United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Colchester_United_vs_Crawley_Town.png",[Soccer] 2026-12-29 19:45 - England - League Two - Colchester United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Crawley Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crewe_Alexandra_vs_Tranmere_Rovers.png",[Soccer] 2026-12-29 19:45 - England - League Two - Crewe Alexandra 󠁧󠁢󠁥󠁮󠁧󠁿 vs Tranmere Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Gillingham_vs_Barnet.png",[Soccer] 2026-12-29 19:45 - England - League Two - Gillingham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Barnet 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Grimsby_Town_vs_Oldham_Athletic.png",[Soccer] 2026-12-29 19:45 - England - League Two - Grimsby Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Oldham Athletic 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newport_County_vs_Shrewsbury_Town.png",[Soccer] 2026-12-29 19:45 - England - League Two - Newport County 󠁧󠁢󠁷󠁬󠁳󠁿 vs Shrewsbury Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Northampton_Town_vs_Cheltenham_Town.png",[Soccer] 2026-12-29 19:45 - England - League Two - Northampton Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Cheltenham Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Port_Vale_vs_Bristol_Rovers.png",[Soccer] 2026-12-29 19:45 - England - League Two - Port Vale 󠁧󠁢󠁥󠁮󠁧󠁿 vs Bristol Rovers 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Rochdale_vs_Salford_City.png",[Soccer] 2026-12-29 19:45 - England - League Two - Rochdale 󠁧󠁢󠁥󠁮󠁧󠁿 vs Salford City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Swindon_Town_vs_Exeter_City.png",[Soccer] 2026-12-29 19:45 - England - League Two - Swindon Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Exeter City 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Walsall_vs_Chesterfield.png",[Soccer] 2026-12-29 19:45 - England - League Two - Walsall 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chesterfield 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/York_City_vs_Fleetwood_Town.png",[Soccer] 2026-12-29 19:45 - England - League Two - York City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Fleetwood Town 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Birmingham_City_vs_Cardiff_City.png",[Soccer] 2026-12-29 20:00 - England - Championship - Birmingham City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Cardiff City 󠁧󠁢󠁷󠁬󠁳󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Reading_vs_Peterborough_United.png",[Soccer] 2026-12-29 20:00 - England - League One - Reading 󠁧󠁢󠁥󠁮󠁧󠁿 vs Peterborough United 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportdigital.Fussball.FHD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Benfica_vs_Sporting_CP.png",[Soccer] 2026-12-29 20:45 - Portugal - Primeira Liga - Benfica vs Sporting CP (Sportdigital Fussball FHD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportdigital%20Fussball%20FHD%20DE&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.2.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brisbane_Roar_W_vs_Perth_Glory_W.png",[Soccer] 2026-12-30 05:50 - Australia - A-League Women - Brisbane Roar W vs Perth Glory W (Sky Sport 2 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.2.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brisbane_Roar_vs_Perth_Glory.png",[Soccer] 2026-12-30 08:40 - Australia - A-League - Brisbane Roar vs Perth Glory (Sky Sport 2 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.8.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/nz/sky-sport-8-nz.webp",[Soccer] 2026-12-30 19:30 - England - Premier League -  vs  (Sky Sport 8 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%208%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Foot.HD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/france/canal-foot-hd-fr.webp",[Soccer] 2026-12-30 19:30 - England - Premier League -  vs  (Canal+ Foot HD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Foot%20HD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Tennis.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Coventry_City_vs_Brentford.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Tennis HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Tennis%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.7.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Coventry_City_vs_Brentford.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 7 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%207%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.7.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Coventry_City_vs_Brentford.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Coventry City 󠁧󠁢󠁥󠁮󠁧󠁿 vs Brentford 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 7 HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%207%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Golf.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_AFC_Bournemouth.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports Golf HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Golf%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.6.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_AFC_Bournemouth.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 6 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%206%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.MAX.2.HD.TR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_AFC_Bournemouth.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS MAX 2 HD TR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%20MAX%202%20HD%20TR&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.6.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Crystal_Palace_vs_AFC_Bournemouth.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Crystal Palace 󠁧󠁢󠁥󠁮󠁧󠁿 vs AFC Bournemouth 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 6 HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%206%20HD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.2.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Fulham_vs_Arsenal.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sport 2 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%202%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.FHD.TR.(Yedek)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Fulham_vs_Arsenal.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 2 FHD TR (Yedek))
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FHD%20TR%20(Yedek)&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.HD.BR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Fulham_vs_Arsenal.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Fulham 󠁧󠁢󠁥󠁮󠁧󠁿 vs Arsenal 󠁧󠁢󠁥󠁮󠁧󠁿 (ESPN HD BR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%20HD%20BR&code=br&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newcastle_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.5.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newcastle_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 5 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%205%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.5.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Newcastle_United_vs_Nottingham_Forest.png",[Soccer] 2026-12-30 19:30 - England - Premier League - Newcastle United 󠁧󠁢󠁥󠁮󠁧󠁿 vs Nottingham Forest 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 5 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%205%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.2.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Up_Venda_Nova_vs_SL_Benfica.png",[Soccer] 2026-12-30 19:30 - Portugal  1st Division - Up Venda Nova vs SL Benfica (Sport TV 2 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%202%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Premier.Sports.1.Ireland.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Dundee_United_vs_Celtic.png",[Soccer] 2026-12-30 19:45 - Scotland - Premiership - Dundee United 󠁧󠁢󠁳󠁣󠁴󠁿 vs Celtic 󠁧󠁢󠁳󠁣󠁴󠁿 (Premier Sports 1 Ireland FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Premier%20Sports%201%20Ireland%20FHD%20UK&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.3.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Dundee_United_vs_Celtic.png",[Soccer] 2026-12-30 19:45 - Scotland - Premiership - Dundee United 󠁧󠁢󠁳󠁣󠁴󠁿 vs Celtic 󠁧󠁢󠁳󠁣󠁴󠁿 (VIP beIN SPORTS 3 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%203%20FHD&code=au&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.3.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_Liverpool.png",[Soccer] 2026-12-30 20:15 - England - Premier League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 3 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%203%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Cytavision.Sports.4.HD.CY" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_Liverpool.png",[Soccer] 2026-12-30 20:15 - England - Premier League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (Cytavision Sports 4 HD CY)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Cytavision%20Sports%204%20HD%20CY&code=cy&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.FHD.TR.(Yedek)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aston_Villa_vs_Liverpool.png",[Soccer] 2026-12-30 20:15 - England - Premier League - Aston Villa 󠁧󠁢󠁥󠁮󠁧󠁿 vs Liverpool 󠁧󠁢󠁥󠁮󠁧󠁿 (beIN SPORTS 2 FHD TR (Yedek))
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FHD%20TR%20(Yedek)&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Canal+.Live.4.SD.FR" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Ipswich_Town_vs_Chelsea.png",[Soccer] 2026-12-30 20:15 - England - Premier League - Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (Canal+ Live 4 SD FR)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Canal%2B%20Live%204%20SD%20FR&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.5.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Ipswich_Town_vs_Chelsea.png",[Soccer] 2026-12-30 20:15 - England - Premier League - Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 5 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%205%20FHD&code=tr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="VIP.beIN.SPORTS.3.FHD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Ipswich_Town_vs_Chelsea.png",[Soccer] 2026-12-30 20:15 - England - Premier League - Ipswich Town 󠁧󠁢󠁥󠁮󠁧󠁿 vs Chelsea 󠁧󠁢󠁥󠁮󠁧󠁿 (VIP beIN SPORTS 3 FHD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=VIP%20beIN%20SPORTS%203%20FHD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.1.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Estoril_vs_Alverca.png",[Soccer] 2026-12-30 20:15 - Portugal - Primeira Liga - Estoril vs Alverca (Sport TV 1 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Deportes.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Aguilas_de_Mexicali_vs_Charros_de_Jalisco.png",[MLB] 2026-12-30 01:30 - Mexican Pacific League Baseball - Águilas de Mexicali vs Charros de Jalisco (Fox Deportes HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Deportes%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ACC.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Syracuse_vs_Florida_State.png",[Basketball] 2026-12-29 23:00 - Men's College Basketball - Syracuse vs Florida State (ACC Network US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ACC%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Washington_Wizards_vs_Toronto_Raptors.png",[Basketball] 2026-12-30 00:30 - NBA - Washington Wizards vs Toronto Raptors (TSN 1 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sport.TV.1.HD.PT" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Boston_Celtics_vs_Chicago_Bulls.png",[Basketball] 2026-12-30 01:00 - NBA - Boston Celtics vs Chicago Bulls (Sport TV 1 HD PT)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sport%20TV%201%20HD%20PT&code=pt&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NY.|.New.York.|..CW.WPIX" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Louisville_vs_Virginia_Tech.png",[Basketball] 2026-12-30 01:00 - Men's College Basketball - Louisville vs Virginia Tech (NY | New York |  CW WPIX)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NY%20%7C%20New%20York%20%7C%20%20CW%20WPIX&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.1.HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Philadelphia_76ers_vs_Phoenix_Suns.png",[Basketball] 2026-12-30 02:00 - NBA - Philadelphia 76ers vs Phoenix Suns (ESPN 1 HD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%201%20HD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="MSG.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/New_York_Knicks_vs_Utah_Jazz.png",[Basketball] 2026-12-30 02:00 - NBA - New York Knicks vs Utah Jazz (MSG US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=MSG%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Anadolu_Efes_vs_Barcelona.png",[Basketball] 2026-12-30 17:30 - EuroLeague - Anadolu Efes vs Barcelona (Max Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/SZTE_Szedeak_vs_Kaposvari_KK.png",[Basketball] 2026-12-30 18:30 - Hungary  NB I. A - SZTE-Szedeak vs Kaposvari KK (M4 Sport FHD HU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="beIN.SPORTS.2.FR.HD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/ASVEL_Lyon_Villeurbanne_vs_Olympiakos.png",[Basketball] 2026-12-30 19:00 - EuroLeague - ASVEL Lyon-Villeurbanne vs Olympiakos (beIN SPORTS 2 FR HD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=beIN%20SPORTS%202%20FR%20HD&code=fr&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ACC.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Stanford_vs_Notre_Dame.png",[Basketball] 2026-12-30 19:00 - Men's College Basketball - Stanford vs Notre Dame (ACC Network US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ACC%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ACC.Network.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/California_vs_North_Carolina.png",[Basketball] 2026-12-30 21:00 - Men's College Basketball - California vs North Carolina (ACC Network US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ACC%20Network%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Fox.Deportes.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Providence_vs_St_John_s_N_Y.png",[Basketball] 2026-12-30 23:00 - Men's College Basketball - Providence vs St. John's N.Y. (Fox Deportes HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Fox%20Deportes%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Norway_U20_vs_Canada_U20.png",[Hockey] 2026-12-29 23:00 - World Championship U20 - Norway U20 vs Canada U20 (TSN 1 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sports.2.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Edmonton_Oilers_vs_Boston_Bruins.png",[Hockey] 2026-12-30 00:30 - NHL - Edmonton Oilers vs Boston Bruins (Viaplay Sports 2 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%202%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Top.Event.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Edmonton_Oilers_vs_Boston_Bruins.png",[Hockey] 2026-12-30 00:30 - NHL - Edmonton Oilers vs Boston Bruins (Sky Sport Top Event HD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Top%20Event%20HD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.5.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/San_Jose_Sea_Lions_W_vs_Boston_W.png",[Hockey] 2026-12-30 03:00 - PWHL - San Jose Sea Lions W vs Boston W (TSN 5 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sportsnet.Ontario.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Toronto_Maple_Leafs_vs_Los_Angeles_Kings.png",[Hockey] 2026-12-30 03:00 - NHL - Toronto Maple Leafs vs Los Angeles Kings (Sportsnet Ontario FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sportsnet%20Ontario%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/DVTK_Jegesmedve_vs_UJPEST_Budapest.png",[Hockey] 2026-12-30 16:00 - Erste Liga - DVTK Jegesmedve vs UJPEST Budapest (M4 Sport FHD HU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="M4.Sport.FHD.HU" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/DVTK_vs_Ujpest.png",[Hockey] 2026-12-30 16:00 - Erste Liga - DVTK vs Ujpest (M4 Sport FHD HU)
+https://cdnlivetv.tv/api/v1/channels/player/?name=M4%20Sport%20FHD%20HU&code=hu&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Norway_U20_vs_Latvia_U20.png",[Hockey] 2026-12-30 19:00 - World Championship U20 - Norway U20 vs Latvia U20 (TSN 1 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.5.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Norway_U20_vs_Latvia_U20.png",[Hockey] 2026-12-30 19:00 - World Championship U20 - Norway U20 vs Latvia U20 (TSN 5 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Viaplay.Sports.2.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Glasgow_Clan_vs_Belfast_Giants.png",[Hockey] 2026-12-30 19:30 - United Kingdom Elite League - Glasgow Clan 󠁧󠁢󠁳󠁣󠁴󠁿 vs Belfast Giants (Viaplay Sports 2 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Viaplay%20Sports%202%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.Top.Event.HD.DE" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Washington_Capitals_vs_New_York_Islanders.png",[Hockey] 2026-12-30 21:00 - NHL - Washington Capitals vs New York Islanders (Sky Sport Top Event HD DE)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%20Top%20Event%20HD%20DE&code=de&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ESPN.2.ULTRA..HD.NL" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Washington_Capitals_vs_New_York_Islanders.png",[Hockey] 2026-12-30 21:00 - NHL - Washington Capitals vs New York Islanders (ESPN 2 ULTRA  HD NL)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ESPN%202%20ULTRA%20%20HD%20NL&code=nl&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Max.Sport.2.HD.BG" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Washington_Capitals_vs_New_York_Islanders.png",[Hockey] 2026-12-30 21:00 - NHL - Washington Capitals vs New York Islanders (Max Sport 2 HD BG)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Max%20Sport%202%20HD%20BG&code=bg&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.5.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_U20_vs_Slovakia_U20.png",[Hockey] 2026-12-30 22:30 - World Championship U20 - Germany U20 vs Slovakia U20 (TSN 5 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.1.HD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_U20_vs_Slovakia_U20.png",[Hockey] 2026-12-30 22:30 - World Championship U20 - Germany U20 vs Slovakia U20 (TSN 1 HD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%201%20HD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="TSN.2.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2026-12-30 01:00 - Wrestling (AEW) -  vs  (TSN 2 FHD CA)
+https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%202%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.1.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Australia_vs_New_Zealand.png",[Cricket] 2026-12-29 23:30 - 3rd Test | Day 5 - Australia vs New Zealand (Sky Sport 1 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%201%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports+.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Perth_Scorchers_vs_Sydney_Thunder.png",[Cricket] 2026-12-30 08:15 - Big Bash League - Perth Scorchers vs Sydney Thunder (Sky Sports+ FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%2B%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.1.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Perth_Scorchers_vs_Sydney_Thunder.png",[Cricket] 2026-12-30 08:15 - Big Bash League - Perth Scorchers vs Sydney Thunder (Sky Sport 1 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%201%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Mix.FHD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/South_Africa_W_vs_India_W.png",[Cricket] 2026-12-30 16:00 - Twenty20 International Women - South Africa W vs India W (Sky Sports Mix FHD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Mix%20FHD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.F1.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-f1-hd-uk.webp",[Darts] 2026-12-30 19:00 - Darts -  vs  (Sky Sports F1 HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20F1%20HD%20UK&code=gb&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sport.1.NZ" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/nz/sky-sport-1-nz.webp",[Darts] 2026-12-30 19:00 - Darts -  vs  (Sky Sport 1 NZ)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sport%201%20NZ&code=nz&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Racing.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://cdnlivetv.tv/api/v1/channels/images6318/united-kingdom/sky-sports-racing-hd-uk.webp",[Horse Racing] 2026-12-30 21:00 - Horse Racing -  vs  (Sky Sports Racing HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Racing%20HD%20UK&code=gb&user=cdnlivetv&plan=free

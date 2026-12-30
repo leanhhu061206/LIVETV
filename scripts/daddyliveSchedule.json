@@ -448,12 +448,76 @@
                 ]
             },
             {
+                "time": "12:55",
+                "event": "\u26bd UAE \ud83c\udde6\ud83c\uddea - UAE Pro League \u2013 Shabab Al Ahli Dubai \ud83c\udde6\ud83c\uddea vs Ittihad Kalba \ud83c\udde6\ud83c\uddea",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1201"
+                    }
+                ]
+            },
+            {
+                "time": "12:55",
+                "event": "\u26bd UAE \ud83c\udde6\ud83c\uddea - UAE Pro League \u2013 Al Wahda FC \ud83c\udde6\ud83c\uddea vs Hatta Club \ud83c\udde6\ud83c\uddea",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1202"
+                    }
+                ]
+            },
+            {
+                "time": "13:00",
+                "event": "\u26bd Tanzania \ud83c\uddf9\ud83c\uddff - Ligi Kuu Bara \u2013 Fountain Gate FC \ud83c\uddf9\ud83c\uddff vs Geita Gold FC \ud83c\uddf9\ud83c\uddff",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1203"
+                    }
+                ]
+            },
+            {
                 "time": "13:00",
                 "event": "\u26bd Jordan League : Al Buqa'a \ud83c\uddef\ud83c\uddf4 vs Shabab Al Ordon \ud83c\uddef\ud83c\uddf4",
                 "channels": [
                     {
                         "channel_name": "Jordan TV Sport",
                         "channel_id": "1"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1204"
+                    }
+                ]
+            },
+            {
+                "time": "13:20",
+                "event": "\u26bd Saudi Arabia \ud83c\uddf8\ud83c\udde6 - Saudi First Division League \u2013 Al-Saqer FC \ud83c\uddf8\ud83c\udde6 vs Hajer FC \ud83c\uddf8\ud83c\udde6",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1205"
+                    }
+                ]
+            },
+            {
+                "time": "13:30",
+                "event": "\u26bd Iraq \ud83c\uddee\ud83c\uddf6 - Iraq Stars League \u2013 Al-Naft SC \ud83c\uddee\ud83c\uddf6 vs Al-Zawraa SC \ud83c\uddee\ud83c\uddf6",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1206"
+                    }
+                ]
+            },
+            {
+                "time": "13:30",
+                "event": "\u26bd Iraq \ud83c\uddee\ud83c\uddf6 - Iraq Stars League \u2013 Al-Minaa SC \ud83c\uddee\ud83c\uddf6 vs Al-Shorta SC \ud83c\uddee\ud83c\uddf6",
+                "channels": [
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1207"
                     }
                 ]
             },
@@ -3204,6 +3268,18 @@
                         "channel_id": "60"
                     },
                     {
+                        "channel_name": "PDC TV HD",
+                        "channel_id": "5000"
+                    },
+                    {
+                        "channel_name": "PDC TV SD",
+                        "channel_id": "5001"
+                    },
+                    {
+                        "channel_name": "Event SD Stream",
+                        "channel_id": "1295"
+                    },
+                    {
                         "channel_name": "Sky Sports+ UK",
                         "channel_id": "36"
                     },
@@ -3370,7 +3446,7 @@
         ],
         "KHL/MHL Ice Hockey \ud83c\udfd2": [
             {
-                "time": "07:49",
+                "time": "12:50",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {
@@ -3380,7 +3456,7 @@
                 ]
             },
             {
-                "time": "07:49",
+                "time": "12:50",
                 "event": "Russia KHL/MHL",
                 "channels": [
                     {

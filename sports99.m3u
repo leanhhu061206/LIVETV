@@ -1,5 +1,3 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="TSN.5.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Norway_U20_vs_Latvia_U20.png",[Hockey] 2026-12-30 19:00 - World Championship U20 - Norway U20 vs Latvia U20 (TSN 5 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20FHD%20CA&code=&user=cdnlivetv&plan=free
-#EXTINF:-1 tvg-id="TSN.5.FHD.CA" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_U20_vs_Slovakia_U20.png",[Hockey] 2026-12-30 22:30 - World Championship U20 - Germany U20 vs Slovakia U20 (TSN 5 FHD CA)
-https://cdnlivetv.tv/api/v1/channels/player/?name=TSN%205%20FHD%20CA&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_U20_vs_Slovakia_U20.png",[Hockey] 2026-12-30 22:30 - World Championship U20 - Germany U20 vs Slovakia U20 (NHL Network HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free

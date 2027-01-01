@@ -1,3 +1,17 @@
 #EXTM3U url-tvg="https://epgshare01.online/epgshare01/epg_ripper_IT1.xml.gz,https://github.com/leanhhu061206/LIVETV/raw/refs/heads/main/epg.xml.gz"
-#EXTINF:-1 tvg-id="NHL.Network.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Germany_U20_vs_Slovakia_U20.png",[Hockey] 2026-12-30 22:30 - World Championship U20 - Germany U20 vs Slovakia U20 (NHL Network HD US)
-https://cdnlivetv.tv/api/v1/channels/player/?name=NHL%20Network%20HD%20US&code=us&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2027-01-01 01:00 - Wrestling (WWE) -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="ECHOSTAR.WWE.HD.KRD" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[WWE] 2027-01-01 20:45 - AEW -  vs  (ECHOSTAR WWE HD KRD)
+https://cdnlivetv.tv/api/v1/channels/player/?name=ECHOSTAR%20WWE%20HD%20KRD&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="PPV.03.ⓧ|.MMA.|.UFC.BJJ.19.|.Tue.29th.Dec.2:00AM.UK/9:00PM.ET" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2027-01-01 21:30 - Boxing -  vs  (PPV 03 ⓧ| MMA | UFC BJJ 19 | Tue 29th Dec 2:00AM UK/9:00PM ET)
+https://cdnlivetv.tv/api/v1/channels/player/?name=PPV%2003%20%E2%93%A7%7C%20MMA%20%7C%20UFC%20BJJ%2019%20%7C%20Tue%2029th%20Dec%202%3A00AM%20UK%2F9%3A00PM%20ET&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.24/7.HD.US" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2027-01-01 21:30 - Boxing -  vs  (UFC 24/7 HD US)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%2024%2F7%20HD%20US&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.2" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2027-01-01 21:30 - Boxing -  vs  (UFC 2)
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%202&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="UFC.3.(Solo.Eventos)" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[MMA] 2027-01-01 21:30 - Boxing -  vs  (UFC 3 (Solo Eventos))
+https://cdnlivetv.tv/api/v1/channels/player/?name=UFC%203%20(Solo%20Eventos)&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="FloCricket.38.|.2027.Hobart.Hurricanes.vs.Brisbane.Heat.-.Cricketⓧ.|.Fri.Jan.1.2027.3:15AM.ET" group-title="Eventi Live SPORTS99 ENG" tvg-logo="https://raw.githubusercontent.com/leanhhu061206/LIVETV/main/logos/Brisbane_Heat_vs_Hobart_Hurricanes.png",[Cricket] 2027-01-01 08:15 - Big Bash League - Brisbane Heat vs Hobart Hurricanes (FloCricket 38 | 2027 Hobart Hurricanes vs Brisbane Heat - Cricketⓧ | Fri Jan 1 2027 3:15AM ET)
+https://cdnlivetv.tv/api/v1/channels/player/?name=FloCricket%2038%20%7C%202027%20Hobart%20Hurricanes%20vs%20Brisbane%20Heat%20-%20Cricket%E2%93%A7%20%7C%20Fri%20Jan%201%202027%203%3A15AM%20ET&code=&user=cdnlivetv&plan=free
+#EXTINF:-1 tvg-id="Sky.Sports.Arena.HD.UK" group-title="Eventi Live SPORTS99 ENG" tvg-logo="",[Darts] 2027-01-01 19:00 - Darts -  vs  (Sky Sports Arena HD UK)
+https://cdnlivetv.tv/api/v1/channels/player/?name=Sky%20Sports%20Arena%20HD%20UK&code=&user=cdnlivetv&plan=free
